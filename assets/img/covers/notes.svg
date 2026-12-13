@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+  <radialGradient id="glow" cx="18%" cy="12%" r="75%"><stop offset="0" stop-color="#c79bff" stop-opacity=".22"/><stop offset="1" stop-color="#c79bff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#0e1118"/>
+<rect width="1600" height="900" fill="url(#dots)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<rect x="100" y="200" width="82" height="560" rx="10" fill="#7aa2ff" fill-opacity=".16" stroke="#7aa2ff" stroke-width="2"/>
+<rect x="100" y="230" width="82" height="6" fill="#7aa2ff" fill-opacity=".7"/>
+<text x="150.0" y="270" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#e9ebf1" text-anchor="start" transform="rotate(90 150.0 270)">Systems</text>
+<rect x="198" y="170" width="92" height="590" rx="10" fill="#f5c451" fill-opacity=".16" stroke="#f5c451" stroke-width="2"/>
+<rect x="198" y="200" width="92" height="6" fill="#f5c451" fill-opacity=".7"/>
+<text x="253.0" y="240" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#e9ebf1" text-anchor="start" transform="rotate(90 253.0 240)">System design</text>
+<rect x="306" y="140" width="102" height="620" rx="10" fill="#5fd3a5" fill-opacity=".16" stroke="#5fd3a5" stroke-width="2"/>
+<rect x="306" y="170" width="102" height="6" fill="#5fd3a5" fill-opacity=".7"/>
+<text x="366.0" y="210" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#e9ebf1" text-anchor="start" transform="rotate(90 366.0 210)">Data structures</text>
+<rect x="424" y="110" width="82" height="650" rx="10" fill="#c79bff" fill-opacity=".16" stroke="#c79bff" stroke-width="2"/>
+<rect x="424" y="140" width="82" height="6" fill="#c79bff" fill-opacity=".7"/>
+<text x="474.0" y="180" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#e9ebf1" text-anchor="start" transform="rotate(90 474.0 180)">AI and ML</text>
+<rect x="522" y="200" width="92" height="560" rx="10" fill="#ff7a59" fill-opacity=".16" stroke="#ff7a59" stroke-width="2"/>
+<rect x="522" y="230" width="92" height="6" fill="#ff7a59" fill-opacity=".7"/>
+<text x="577.0" y="270" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#e9ebf1" text-anchor="start" transform="rotate(90 577.0 270)">Data</text>
+<rect x="630" y="170" width="102" height="590" rx="10" fill="#7aa2ff" fill-opacity=".16" stroke="#7aa2ff" stroke-width="2"/>
+<rect x="630" y="200" width="102" height="6" fill="#7aa2ff" fill-opacity=".7"/>
+<text x="690.0" y="240" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#e9ebf1" text-anchor="start" transform="rotate(90 690.0 240)">Infrastructure</text>
+<rect x="748" y="140" width="82" height="620" rx="10" fill="#5fd3a5" fill-opacity=".16" stroke="#5fd3a5" stroke-width="2"/>
+<rect x="748" y="170" width="82" height="6" fill="#5fd3a5" fill-opacity=".7"/>
+<text x="798.0" y="210" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#e9ebf1" text-anchor="start" transform="rotate(90 798.0 210)">Dev practices</text>
+<rect x="846" y="110" width="92" height="650" rx="10" fill="#f5c451" fill-opacity=".16" stroke="#f5c451" stroke-width="2"/>
+<rect x="846" y="140" width="92" height="6" fill="#f5c451" fill-opacity=".7"/>
+<text x="901.0" y="180" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#e9ebf1" text-anchor="start" transform="rotate(90 901.0 180)">Foundations</text>
+<rect x="954" y="200" width="102" height="560" rx="10" fill="#c79bff" fill-opacity=".16" stroke="#c79bff" stroke-width="2"/>
+<rect x="954" y="230" width="102" height="6" fill="#c79bff" fill-opacity=".7"/>
+<text x="1014.0" y="270" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#e9ebf1" text-anchor="start" transform="rotate(90 1014.0 270)">Behavioral</text>
+<rect x="90" y="760" width="992" height="14" rx="4" fill="#262d3b"/>
+<text x="1110" y="230" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="92" font-weight="700" fill="#e9ebf1" text-anchor="start" >1,200+</text>
+<text x="1114" y="274" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="400" fill="#8e96a8" text-anchor="start" >pages, bookmarked by topic</text>
+<text x="1110" y="420" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="92" font-weight="700" fill="#e9ebf1" text-anchor="start" >38</text>
+<text x="1114" y="464" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="400" fill="#8e96a8" text-anchor="start" >editions</text>
+<text x="1110" y="610" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="92" font-weight="700" fill="#e9ebf1" text-anchor="start" >240+</text>
+<text x="1114" y="654" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="400" fill="#8e96a8" text-anchor="start" >flashcards</text>
+<text x="1110" y="120" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="600" fill="#f5c451" text-anchor="start" >Typeset in LaTeX</text>
+</svg>

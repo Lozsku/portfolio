@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+  <radialGradient id="glow" cx="18%" cy="12%" r="75%"><stop offset="0" stop-color="#f5c451" stop-opacity=".22"/><stop offset="1" stop-color="#f5c451" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#0e1118"/>
+<rect width="1600" height="900" fill="url(#dots)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<text x="110" y="300" font-family="'Kohinoor Devanagari','Noto Sans Devanagari',sans-serif" font-size="210" font-weight="700" fill="#e9ebf1" text-anchor="start" >साथी</text>
+<text x="116" y="380" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="40" font-weight="500" fill="#8e96a8" text-anchor="start" >Welfare schemes, found by voice</text>
+<rect x="116" y="430" width="159" height="56" rx="28" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="195.5" y="467" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#e9ebf1" text-anchor="middle" >English</text>
+<rect x="289" y="430" width="125" height="56" rx="28" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="351.5" y="467" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#e9ebf1" text-anchor="middle" >हिंदी</text>
+<rect x="428" y="430" width="125" height="56" rx="28" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="490.5" y="467" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#e9ebf1" text-anchor="middle" >বাংলা</text>
+<rect x="567" y="430" width="125" height="56" rx="28" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="629.5" y="467" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#e9ebf1" text-anchor="middle" >தமிழ்</text>
+<rect x="706" y="430" width="142" height="56" rx="28" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="777.0" y="467" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#e9ebf1" text-anchor="middle" >తెలుగు</text>
+<rect x="862" y="430" width="125" height="56" rx="28" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="924.5" y="467" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#e9ebf1" text-anchor="middle" >मराठी</text>
+<rect x="116" y="600" width="237.0" height="70" rx="16" fill="#7aa2ff" fill-opacity=".14" stroke="#7aa2ff" stroke-width="2"/>
+<text x="234.5" y="644" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#e9ebf1" text-anchor="middle" >Speak one line</text>
+<path d="M361.0 635 H393.0" stroke="#8e96a8" stroke-width="3"/><path d="M383.0 625 L395.0 635 L383.0 645" fill="none" stroke="#8e96a8" stroke-width="3"/>
+<rect x="399.0" y="600" width="142.5" height="70" rx="16" fill="#c79bff" fill-opacity=".14" stroke="#c79bff" stroke-width="2"/>
+<text x="470.25" y="644" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#e9ebf1" text-anchor="middle" >Profile</text>
+<path d="M549.5 635 H581.5" stroke="#8e96a8" stroke-width="3"/><path d="M571.5 625 L583.5 635 L571.5 645" fill="none" stroke="#8e96a8" stroke-width="3"/>
+<rect x="587.5" y="600" width="210.0" height="70" rx="16" fill="#f5c451" fill-opacity=".14" stroke="#f5c451" stroke-width="2"/>
+<text x="692.5" y="644" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#e9ebf1" text-anchor="middle" >Rules engine</text>
+<path d="M805.5 635 H837.5" stroke="#8e96a8" stroke-width="3"/><path d="M827.5 625 L839.5 635 L827.5 645" fill="none" stroke="#8e96a8" stroke-width="3"/>
+<rect x="843.5" y="600" width="277.5" height="70" rx="16" fill="#5fd3a5" fill-opacity=".14" stroke="#5fd3a5" stroke-width="2"/>
+<text x="982.25" y="644" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#e9ebf1" text-anchor="middle" >Schemes + reasons</text>
+<path d="M1129.0 635 H1161.0" stroke="#8e96a8" stroke-width="3"/><path d="M1151.0 625 L1163.0 635 L1151.0 645" fill="none" stroke="#8e96a8" stroke-width="3"/>
+<rect x="1167.0" y="600" width="237.0" height="70" rx="16" fill="#ff7a59" fill-opacity=".14" stroke="#ff7a59" stroke-width="2"/>
+<text x="1285.5" y="644" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#e9ebf1" text-anchor="middle" >Steps to apply</text>
+<text x="116" y="760" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="400" fill="#8e96a8" text-anchor="start" >Eligibility is decided by auditable rules in code. Works offline.</text>
+</svg>

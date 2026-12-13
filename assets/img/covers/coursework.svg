@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+  <radialGradient id="glow" cx="18%" cy="12%" r="75%"><stop offset="0" stop-color="#5fd3a5" stop-opacity=".22"/><stop offset="1" stop-color="#5fd3a5" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#0e1118"/>
+<rect width="1600" height="900" fill="url(#dots)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<text x="90" y="120" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="30" font-weight="500" fill="#8e96a8" text-anchor="start" >IIT Delhi · systems coursework</text>
+<rect x="90" y="170" width="450" height="320" rx="24" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="124" y="270" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#5fd3a5" text-anchor="start" >xv6</text>
+<text x="124" y="335" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >Copy-on-write fork and page</text>
+<text x="124" y="371" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >swapping in the kernel</text>
+<text x="124" y="456" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="start" >C</text>
+<rect x="575" y="170" width="450" height="320" rx="24" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="609" y="270" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#f5c451" text-anchor="start" >CUDA</text>
+<text x="609" y="335" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >LeNet-5 with custom kernels</text>
+<text x="609" y="371" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >and streams</text>
+<text x="609" y="456" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="start" >C++</text>
+<rect x="1060" y="170" width="450" height="320" rx="24" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1094" y="270" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#7aa2ff" text-anchor="start" >MPI</text>
+<text x="1094" y="335" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >Maze generation and solving</text>
+<text x="1094" y="371" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >across processes</text>
+<text x="1094" y="456" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="start" >C++</text>
+<rect x="90" y="525" width="450" height="320" rx="24" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="124" y="625" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#c79bff" text-anchor="start" >OCaml</text>
+<text x="124" y="690" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >Lexer, parser, SECD</text>
+<text x="124" y="726" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >machine, Prolog interpreter</text>
+<text x="124" y="811" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="start" >OCaml</text>
+<rect x="575" y="525" width="450" height="320" rx="24" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="609" y="625" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#ff7a59" text-anchor="start" >FP-tree</text>
+<text x="609" y="690" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >Lossless compression of</text>
+<text x="609" y="726" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >transaction data</text>
+<text x="609" y="811" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="start" >C++</text>
+<rect x="1060" y="525" width="450" height="320" rx="24" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1094" y="625" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#5fd3a5" text-anchor="start" >UDP</text>
+<text x="1094" y="690" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >Reliable transfer with</text>
+<text x="1094" y="726" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >congestion control</text>
+<text x="1094" y="811" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="start" >Python</text>
+</svg>

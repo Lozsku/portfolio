@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+  <radialGradient id="glow" cx="18%" cy="12%" r="75%"><stop offset="0" stop-color="#d97757" stop-opacity=".22"/><stop offset="1" stop-color="#d97757" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#0e1118"/>
+<rect width="1600" height="900" fill="url(#dots)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<rect x="90" y="250" width="250" height="170" rx="22" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="215" y="320" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e9ebf1" text-anchor="middle" >Budget</text>
+<text x="215" y="360" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e9ebf1" text-anchor="middle" >request</text>
+<path d="M345 335 H416" stroke="#8e96a8" stroke-width="3"/><path d="M406 325 L420 335 L406 345" fill="none" stroke="#8e96a8" stroke-width="3"/>
+<rect x="425" y="120" width="560" height="430" rx="26" fill="#151a24" stroke="#d97757" stroke-width="3"/>
+<text x="465" y="180" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#e9ebf1" text-anchor="start" >Claude agent loop</text>
+<text x="465" y="216" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="400" fill="#8e96a8" text-anchor="start" >reads data as of the cutoff date</text>
+<rect x="465" y="250" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="543" y="282" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >get_brief</text>
+<rect x="635" y="250" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="713" y="282" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >query_metrics</text>
+<rect x="805" y="250" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="883" y="282" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >list_ads</text>
+<rect x="465" y="316" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="543" y="348" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >ab_results</text>
+<rect x="635" y="316" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="713" y="348" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >inspect_image</text>
+<rect x="805" y="316" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="883" y="348" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >video_frames</text>
+<rect x="465" y="382" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="543" y="414" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >placements</text>
+<rect x="635" y="382" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="713" y="414" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >limits</text>
+<rect x="805" y="382" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="883" y="414" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >pending</text>
+<rect x="465" y="448" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="543" y="480" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >budget_caps</text>
+<rect x="635" y="448" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="713" y="480" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8e96a8" text-anchor="middle" >creatives</text>
+<rect x="805" y="448" width="156" height="50" rx="12" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="883" y="480" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#d97757" text-anchor="middle" >submit_plan</text>
+<path d="M990 335 H1061" stroke="#8e96a8" stroke-width="3"/><path d="M1051 325 L1065 335 L1051 345" fill="none" stroke="#8e96a8" stroke-width="3"/>
+<rect x="1070" y="160" width="440" height="150" rx="22" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1100" y="222" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e9ebf1" text-anchor="start" >Plan validator</text>
+<text x="1100" y="262" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="400" fill="#8e96a8" text-anchor="start" >repair loop · rule-based fallback</text>
+<path d="M1290 315 V365" stroke="#8e96a8" stroke-width="3"/><path d="M1280 352 L1290 366 L1300 352" fill="none" stroke="#8e96a8" stroke-width="3"/>
+<rect x="1070" y="370" width="440" height="150" rx="22" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1100" y="432" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e9ebf1" text-anchor="start" >Evaluator</text>
+<text x="1100" y="472" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="400" fill="#8e96a8" text-anchor="start" >evidence · reasoning · LLM judge</text>
+<text x="90" y="640" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="500" fill="#8e96a8" text-anchor="start" >HackerRank Orchestrate · December 2026</text>
+<rect x="90.0" y="700" width="338.5" height="120" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="116.0" y="752" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >500</text>
+<text x="116.0" y="788" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >budget requests</text>
+<rect x="450.5" y="700" width="338.5" height="120" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="476.5" y="752" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >12</text>
+<text x="476.5" y="788" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >agent tools</text>
+<rect x="811.0" y="700" width="338.5" height="120" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="837.0" y="752" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >37/37</text>
+<text x="837.0" y="788" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >sample allocations</text>
+<rect x="1171.5" y="700" width="338.5" height="120" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1197.5" y="752" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >270/270</text>
+<text x="1197.5" y="788" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >sample metrics</text>
+</svg>

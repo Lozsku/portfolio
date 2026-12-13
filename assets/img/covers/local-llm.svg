@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+  <radialGradient id="glow" cx="18%" cy="12%" r="75%"><stop offset="0" stop-color="#7aa2ff" stop-opacity=".22"/><stop offset="1" stop-color="#7aa2ff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#0e1118"/>
+<rect width="1600" height="900" fill="url(#dots)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<rect x="90" y="80" width="760" height="600" rx="26" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="130" y="140" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="500" fill="#8e96a8" text-anchor="start" >Tiny Storyteller · 31M</text>
+<text x="130" y="215" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >Once</text>
+<text x="217.0" y="215" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >upon</text>
+<text x="304.0" y="215" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >a</text>
+<text x="338.8" y="215" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >time,</text>
+<text x="443.20000000000005" y="215" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >there</text>
+<text x="547.6" y="215" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >was</text>
+<text x="617.2" y="215" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >a</text>
+<text x="652.0" y="215" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >little</text>
+<text x="130" y="275" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >girl</text>
+<text x="217.0" y="275" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >named</text>
+<text x="321.4" y="275" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >Mia</text>
+<text x="391.0" y="275" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >who</text>
+<text x="460.6" y="275" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >found</text>
+<text x="565.0" y="275" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#8e96a8" text-anchor="start" >a</text>
+<rect x="595" y="244" width="97" height="44" rx="7" fill="#f5c451" fill-opacity=".2"/>
+<rect x="595" y="284" width="97" height="3" fill="#f5c451"/>
+<text x="599.8" y="275" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >shiny</text>
+<text x="704.1999999999999" y="275" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >key.</text>
+<text x="130" y="335" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >She</text>
+<text x="199.6" y="335" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >was</text>
+<text x="269.2" y="335" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >very</text>
+<text x="356.2" y="335" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >happy</text>
+<text x="460.6" y="335" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >and</text>
+<rect x="525" y="304" width="132" height="44" rx="7" fill="#f5c451" fill-opacity=".2"/>
+<rect x="525" y="344" width="132" height="3" fill="#f5c451"/>
+<text x="530.2" y="335" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >excited</text>
+<text x="669.4000000000001" y="335" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >to</text>
+<text x="721.6000000000001" y="335" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >find</text>
+<text x="130" y="395" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >the</text>
+<text x="199.6" y="395" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >key.</text>
+<text x="286.6" y="395" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >She</text>
+<rect x="351" y="364" width="114" height="44" rx="7" fill="#ff7a59" fill-opacity=".2"/>
+<rect x="351" y="404" width="114" height="3" fill="#ff7a59"/>
+<text x="356.20000000000005" y="395" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >walked</text>
+<text x="478.0" y="395" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >around</text>
+<text x="599.8" y="395" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >her</text>
+<text x="669.4" y="395" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >house</text>
+<text x="130" y="455" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >and</text>
+<rect x="195" y="424" width="149" height="44" rx="7" fill="#ff7a59" fill-opacity=".2"/>
+<rect x="195" y="464" width="149" height="3" fill="#ff7a59"/>
+<text x="199.6" y="455" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >searched</text>
+<text x="356.2" y="455" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >in</text>
+<text x="408.4" y="455" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >her</text>
+<rect x="473" y="424" width="97" height="44" rx="7" fill="#f5c451" fill-opacity=".2"/>
+<rect x="473" y="464" width="97" height="3" fill="#f5c451"/>
+<text x="478.0" y="455" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="29" font-weight="500" fill="#e9ebf1" text-anchor="start" >room.</text>
+<rect x="582" y="427" width="16" height="36" fill="#f5c451"/>
+<rect x="890" y="80" width="620" height="600" rx="26" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="926" y="140" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="500" fill="#8e96a8" text-anchor="start" >Scaling, bits per byte</text>
+<line x1="940" y1="225" x2="1470" y2="225" stroke="#262d3b" stroke-dasharray="4 8"/>
+<text x="936" y="216.61538461538464" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8e96a8" text-anchor="end" >0.70</text>
+<line x1="940" y1="371" x2="1470" y2="371" stroke="#262d3b" stroke-dasharray="4 8"/>
+<text x="936" y="362.7692307692306" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8e96a8" text-anchor="end" >0.65</text>
+<line x1="940" y1="517" x2="1470" y2="517" stroke="#262d3b" stroke-dasharray="4 8"/>
+<text x="936" y="508.9230769230769" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="400" fill="#8e96a8" text-anchor="end" >0.60</text>
+<polyline points="960,228 1102,388 1218,473 1276,508 1357,546 1430,572" fill="none" stroke="#7aa2ff" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="960" cy="228" r="9" fill="#7aa2ff" stroke="#151a24" stroke-width="3"/>
+<text x="960.0" y="205.53846153846155" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="600" fill="#e9ebf1" text-anchor="middle" >1.3M</text>
+<circle cx="1102" cy="388" r="9" fill="#7aa2ff" stroke="#151a24" stroke-width="3"/>
+<text x="1102.4706710439414" y="366.30769230769215" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="600" fill="#e9ebf1" text-anchor="middle" >3.4M</text>
+<circle cx="1218" cy="473" r="9" fill="#7aa2ff" stroke="#151a24" stroke-width="3"/>
+<text x="1217.7180236294064" y="451.076923076923" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="600" fill="#e9ebf1" text-anchor="middle" >7.4M</text>
+<circle cx="1276" cy="508" r="9" fill="#7aa2ff" stroke="#151a24" stroke-width="3"/>
+<text x="1276.4624524723376" y="486.1538461538461" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="600" fill="#e9ebf1" text-anchor="middle" >11M</text>
+<circle cx="1357" cy="546" r="9" fill="#7aa2ff" stroke="#151a24" stroke-width="3"/>
+<text x="1357.4542812146165" y="524.1538461538461" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="600" fill="#e9ebf1" text-anchor="middle" >19M</text>
+<circle cx="1430" cy="572" r="9" fill="#7aa2ff" stroke="#151a24" stroke-width="3"/>
+<text x="1430.0" y="550.4615384615385" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="17" font-weight="600" fill="#e9ebf1" text-anchor="middle" >31M</text>
+<text x="1470" y="646" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="400" fill="#8e96a8" text-anchor="end" >1.3M to 31M parameters</text>
+<rect x="90.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="116.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >31M</text>
+<text x="116.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >parameters, from scratch</text>
+<rect x="450.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="476.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >0.58</text>
+<text x="476.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >bits per byte, from 1.26</text>
+<rect x="811.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="837.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >1.7×</text>
+<text x="837.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >MLX faster than PyTorch</text>
+<rect x="1171.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1197.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >100+</text>
+<text x="1197.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >experiments, predicted first</text>
+</svg>

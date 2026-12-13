@@ -1,0 +1,580 @@
+/*
+  All the words on the site live in this file.
+  Edit the text below, save, and refresh the page. No build step.
+  See README.md for what each field does.
+*/
+window.SITE = {
+  name: "Harsha Vardhan Somisetty",
+  shortName: "Harsha",
+  role: "Senior Software Engineer",
+  location: "Bengaluru, India",
+  email: "harsha.somisetty01@gmail.com",
+  links: {
+    github: "https://github.com/Lozsku",
+    linkedin: "https://www.linkedin.com/in/harsha-vardhan-somisetty",
+  },
+
+  hero: {
+    kicker: "Senior Software Engineer · Bengaluru · IIT Delhi",
+    // The hero line is "typed" one token at a time. Split it where you want each token to appear.
+    tokens: ["I ", "build ", "language ", "models, ", "voice ", "agents ", "and ", "trading ", "systems, ", "and ", "I ", "measure ", "everything ", "they ", "do."],
+    // Tokens shaded amber ("unsure") or coral ("a long shot"), like the Tiny Storyteller demo.
+    unsure: ["language ", "trading "],
+    longShot: ["measure "],
+    intro:
+      "I train language models from the tokenizer up, ship voice agents that act on real systems, and run a 29-strategy trading platform in production. Every result on this page has a number behind it.",
+    stats: [
+      { value: "31M", label: "parameter language model, trained from scratch" },
+      { value: "29", label: "live trading strategies, backtested on their own code" },
+      { value: "26/27", label: "voice tests passed in five languages under plant noise" },
+      { value: "AIR 49", label: "JEE Main 2020, among 1.1 million candidates" },
+    ],
+  },
+
+  about: [
+    "I'm a Senior Software Engineer in Bengaluru with a B.Tech in Computer Science from IIT Delhi. I design and run production monitoring systems for large enterprises, and I build AI and trading systems end to end.",
+    "My machine learning work covers the whole stack: tokenizers, training loops, scaling studies, inference engines and evaluation. On top of that I build agents that take real actions, such as filing a maintenance work order from a spoken Telugu request, along with the infrastructure that keeps them reliable.",
+    "I work from evidence. Every experiment starts with a written prediction and ends with a measurement against a fixed baseline. Every decision that carries risk, whether money, safety or eligibility, runs through tested, deterministic code with a clear audit trail.",
+    "Before industry I did research at Samsung R&D on deep learning for sound source localization. I was a KVPY scholar and ranked 49th in India in JEE Main.",
+  ],
+  aboutFacts: [
+    { label: "Education", value: "B.Tech, Computer Science and Engineering", sub: "IIT Delhi, 2020 to 2024", logo: "assets/img/iitd-logo.svg", logoAlt: "IIT Delhi logo" },
+    { label: "Role", value: "Senior Software Engineer" },
+    { label: "Research", value: "Samsung R&D, Bangalore" },
+    { label: "Based in", value: "Bengaluru, India" },
+  ],
+
+  /*
+    Projects. Fields:
+      id          short name used in the link (#/project/<id>)
+      title, tagline, year, kind ("Personal", "Hackathon", "Coursework", "Research")
+      featured    true = shown large at the top (in the order they appear here)
+      filters     which filter buttons show it: "ai", "ml", "systems", "tools", "coursework"
+      stack       list of technologies
+      summary     1 to 2 sentences for the card
+      highlights  big numbers for the detail view
+      cover       { type: "image" | "video" | "none", src, poster, alt, contain, position }
+      intro       optional extra slide shown first in the detail view
+      gallery     images for the detail view: { src, alt, caption }
+      body        paragraphs for the detail view
+      points      bullet list for the detail view
+      links       [{ label, url }]
+      private     true = the repository is private (shows a "Private repo" badge)
+  */
+  projects: [
+    {
+      id: "local-llm",
+      title: "A language model from scratch, on a MacBook Air",
+      tagline: "MLX vs PyTorch, 1.3M to 31M parameters, one change at a time",
+      year: "2026",
+      kind: "Personal",
+      featured: true,
+      filters: ["ml", "ai"],
+      stack: ["Python", "MLX", "PyTorch", "BPE tokenizer", "Server-Sent Events", "Manim"],
+      summary:
+        "A Llama-style language model built end to end: tokenizer, data pipeline, training loop, inference engine and evaluation. More than 100 experiments, each with a prediction committed to git before it ran.",
+      highlights: [
+        { value: "1.26 → 0.58", label: "bits per byte, first model to final model" },
+        { value: "1.7×", label: "faster training after porting PyTorch to MLX" },
+        { value: "28%", label: "fewer parameters: the Llama-style block beat GPT-2" },
+        { value: "2.6×", label: "faster generation with a KV cache at 512 tokens" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/local-llm.svg", alt: "Cover: a story written by the 31M model with unsure words shaded, and the scaling curve from 1.3M to 31M parameters" },
+      intro: { type: "video", src: "assets/video/local-llm-hero.mp4", poster: "assets/img/local-llm/hero-poster.webp", alt: "Animation of the model predicting the next token", caption: "The model predicting one token at a time. Animated with Manim." },
+      gallery: [
+        { src: "assets/img/local-llm/storyteller.webp", alt: "Tiny Storyteller web page with words shaded by model confidence", caption: "Tiny Storyteller: the 31M model writes a story word by word. Amber words were uncertain, coral words were long shots." },
+        { src: "assets/img/local-llm/scaling.webp", alt: "Chart: bits per byte falls from 0.699 at 1.3M parameters to 0.581 at 31M", caption: "Scaling from 1.3M to 31M parameters on identical data. Each step up in size wins, by a smaller margin each time." },
+        { src: "assets/img/local-llm/training-recipe.webp", alt: "Chart of every training experiment against the baseline", caption: "The training recipe (learning rate, WSD schedule, Muon) took the score from 0.800 to 0.721, the largest gain of the project." },
+        { src: "assets/img/local-llm/architecture-ablation.webp", alt: "Chart of each architecture change against the GPT-2 baseline", caption: "GPT-2 to Llama, one component at a time. RoPE, QK-norm and SwiGLU each contributed about 1%." },
+        { src: "assets/img/local-llm/torch-vs-mlx.webp", alt: "Chart comparing PyTorch and MLX training curves", caption: "Identical results in PyTorch and Apple's MLX, with MLX training 1.7× faster." },
+        { src: "assets/img/local-llm/inference.webp", alt: "Chart of inference experiments", caption: "Inference experiments: KV cache, sampling methods, 4-bit quantization and speculative decoding." },
+        { src: "assets/img/local-llm/pipeline.webp", alt: "Pipeline diagram: data, tokenizer, pipeline, model, training, inference, evaluation", caption: "Eleven checkpoints, from raw data to a shipped story server." },
+      ],
+      body: [
+        "This project measures the modern language-model recipe directly. I built a GPT from scratch on a 16 GB laptop, changed one thing per experiment, and scored every run in bits per byte on the full TinyStories validation set, so tokenizers of different sizes compare fairly.",
+        "Before each experiment I committed a written prediction to git. That record keeps the conclusions clean, and it exposed where intuition fails: about half the predictions held, and the misses shared a pattern.",
+        "The debugging was as instructive as the results. I traced grader noise to a randomly sampled validation set and fixed it by scoring every run on the same text. I showed the data loader was 1.5% of a step, contradicting the profiler. When Muon ranked last among optimizers, I read the library source, found weight decay applied before orthogonalization, and corrected it; Muon then delivered the largest single gain of the project.",
+      ],
+      points: [
+        "Byte-pair tokenizer written from scratch. With caching, the Python encoder outran a Rust tokenizer on a single stream (16 vs 4.9 MB/s) on TinyStories.",
+        "Iso-compute scaling sweeps from 1.3M to 31M parameters; the compute-optimal point sits near 8.5 tokens per parameter.",
+        "Inference engine with a KV cache, min-p sampling, 4-bit quantization (1.8× faster for +0.003 bits per byte) and speculative decoding with identical output.",
+        "Evaluation with a blinded LLM judge (4.2 of 10 at 1.3M up to 5.5 at 31M), knowledge probes, and n-gram checks confirming zero copied training text.",
+        "Shipped as a local story server, a paper-style write-up and a blog post.",
+      ],
+      links: [
+        { label: "GitHub", url: "https://github.com/Lozsku/local-llm" },
+        { label: "Blog post", url: "https://github.com/Lozsku/local-llm/blob/main/docs/blog.md" },
+      ],
+    },
+    {
+      id: "trading",
+      title: "Algorithmic trading platform",
+      tagline: "29 live strategies on Indian markets, running six days a week on a 1 GB server",
+      year: "2026",
+      kind: "Personal",
+      featured: true,
+      private: true,
+      filters: ["systems", "tools"],
+      stack: ["Python", "Flask", "WebSockets", "SQLite", "DuckDB", "Parquet", "Optuna", "Grafana", "systemd"],
+      summary:
+        "A production trading system for NSE equities, index options, futures and MCX commodities. Paper, live and backtest share one code path, and the backtester replays the real strategy code on a virtual clock.",
+      highlights: [
+        { value: "29", label: "live strategies across options, equities, futures and commodities" },
+        { value: "~50,800", label: "lines of Python, 394 commits in ten weeks, solo" },
+        { value: "216", label: "tests in CI, plus lint, secret scanning and dependency audit" },
+        { value: "₹0", label: "infrastructure cost on two free-tier cloud VMs" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/trading.svg", alt: "Illustration: candlestick chart with VWAP, entry and exit markers, the strategy mix and key numbers" },
+      gallery: [
+        { src: "assets/img/covers/trading.svg", alt: "Strategy mix and key numbers", caption: "29 live strategies: 22 on index options, 4 on equities, 2 on MCX commodities and 1 on futures. The chart is an illustration." },
+        { src: "assets/img/trading/architecture-at-a-glance.webp", alt: "Architecture: data sources, one market data facade, 29 strategy loops, paper and live execution, SQLite and DuckDB storage", caption: "Strategies read all data through one facade. Paper and live orders share one execution path, and cold snapshots archive to Parquet." },
+        { src: "assets/img/trading/architecture.webp", alt: "Architecture: data sources, hubs, strategies, persistence and backtest", caption: "The backtester swaps the live data layer for a replay layer and a virtual clock, then runs the unchanged strategy files." },
+      ],
+      body: [
+        "The platform runs 29 strategies across NSE equities, NIFTY, BANKNIFTY and SENSEX options, NIFTY futures, and Gold and Crude Oil options on MCX. It trades through a Zerodha account, takes live data from Angel One with Yahoo Finance as a fallback, and runs from 09:00 to 23:30, six days a week.",
+        "The engineering centres on correctness and uptime. A stateful financial process has to stay alive for fourteen hours a day inside 1 GB of RAM, never invent a price, never place an order twice, and produce numbers that justify changing live parameters. Paper and live share one execution path, so paper P&L reflects what a live run would have done, and a reconciler reports any drift between strategy state and actual positions as a metric.",
+        "The backtester replays the real strategy files under a virtual clock, with grid sweeps, Optuna optimization, walk-forward validation and a data-fidelity grade for every run. A clean rebuild, AlgoPulse, moves the design to FastAPI, asyncio, a typed event bus, PostgreSQL with TimescaleDB and a Next.js dashboard.",
+      ],
+      points: [
+        "One market data facade with caching, throttling and backoff. Switching the data source from NSE to Angel One changed one layer and zero strategies.",
+        "Two-tier storage: hot state in SQLite, cold option-chain snapshots in Parquet queried through DuckDB with capped memory.",
+        "Diagnosed and contained a SIGBUS crash from memory-mapped Parquet and an eventlet SSL recursion bug, keeping the real-time dashboard intact.",
+        "Self-hosted monitoring on a second VM: Prometheus-format metrics into VictoriaMetrics, logs into Loki, Grafana dashboards and GlitchTip for exceptions.",
+        "Mobile-friendly web dashboard, a Textual terminal client, and a Telegram bot that starts and stops strategies and restarts the service out of band.",
+        "Every write endpoint sits behind a key check with constant-time comparison and short-lived session tokens. Heavy endpoints are rate limited.",
+      ],
+      links: [],
+    },
+    {
+      id: "yantramitra",
+      title: "YantraMitra",
+      tagline: "A hands-free voice co-pilot for plant maintenance technicians",
+      year: "2026",
+      kind: "Hackathon",
+      featured: true,
+      filters: ["ai"],
+      stack: ["Gemini Live API", "FastAPI", "WebSockets", "Vertex AI Search", "Firestore", "Cloud Run", "Google ADK"],
+      summary:
+        "Technicians speak in Telugu, Hindi, Tamil, Marathi or English, mixed freely. The agent answers from manuals, shift chats, past work orders and live sensor data, and files a work order only after a spoken read-back and a clear yes.",
+      highlights: [
+        { value: "26/27", label: "voice test runs passed, from clean audio down to 0 dB plant noise" },
+        { value: "1.8 s", label: "median from end of speech to first spoken word" },
+        { value: "3/3", label: "mid-answer interruptions handled" },
+        { value: "19", label: "plant documents searched, in three languages" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/yantramitra.svg", alt: "Cover: a Telugu and Hindi conversation with the voice agent that ends in a verified work order" },
+      gallery: [
+        { src: "assets/img/yantramitra/work-order.webp", alt: "A Telugu and Hindi conversation that ends in a verified work order", caption: "A technician asks in Telugu. The answer cites its sources, and the work order is verified by reading it back from the maintenance API." },
+        { src: "assets/img/yantramitra/readback.webp", alt: "The agent reading back a work order before creating it", caption: "Every work order is read back aloud and waits for the technician's yes." },
+        { src: "assets/img/yantramitra/supervisor-board.webp", alt: "Supervisor board with work orders and permit requests", caption: "The supervisor board shows each work order with its evidence. Isolation permits require a shift in-charge's approval." },
+        { src: "assets/img/yantramitra/architecture.webp", alt: "Architecture diagram: browser, Cloud Run, Gemini Live, Vertex AI Search, maintenance API", caption: "Browser audio streams over a WebSocket to FastAPI on Cloud Run, which runs the Gemini Live session and its tools." },
+        { src: "assets/img/yantramitra/confirm-execute-verify.webp", alt: "Confirm, execute, verify flow diagram", caption: "Confirm, execute, verify. The consent check runs in code on the transcript." },
+        { src: "assets/img/yantramitra/eval-by-noise.webp", alt: "Chart of voice evaluation results by noise level", caption: "Voice evaluation across five languages at clean, 5 dB and 0 dB signal-to-noise." },
+      ],
+      body: [
+        "A technician at a noisy kiln fan asks: 'Kiln ID fan lo vibration ekkuva undi, last time em chesaru?' YantraMitra understands the code-mixed speech, checks live readings and alarms, searches manuals, SOPs, the reliability wiki, shift chats and past work orders, and answers in Telugu with its sources named.",
+        "It reads the recent history of every sensor, so it reports that a motor current is normal now and crossed its alarm twice in the last five minutes. Asked for a work order, it drafts one, reads it back, and executes only on a clear yes. 'Haan, lekin P2 rakho' counts as a change request, and the code treats it that way.",
+        "Built for Build with Google Gemini (Hack2skill). Plant data, manuals and history in the demo are synthetic.",
+      ],
+      points: [
+        "The consent gate is enforced in code: the action stays locked until the transcript holds a yes to the read-back.",
+        "The maintenance system is a real REST API backed by Firestore, so connecting a different maintenance system is a configuration change.",
+        "Jobs that need isolation become permit requests that only a shift in-charge can approve.",
+        "Cost controls: a project budget with automatic billing cut-off, a single Cloud Run instance with scale to zero, and a daily voice-minute cap.",
+      ],
+      links: [
+        { label: "Live demo", url: "https://yantramitra-8567287533.asia-south1.run.app" },
+        { label: "GitHub", url: "https://github.com/Lozsku/yantramitra" },
+      ],
+    },
+    {
+      id: "shipgate",
+      title: "ShipGate",
+      tagline: "A coding task factory where execution decides what ships",
+      year: "2026",
+      kind: "Hackathon",
+      filters: ["ai", "tools"],
+      stack: ["Python", "Docker", "Harbor", "pytest", "Mutation testing", "Claude", "Gemini"],
+      summary:
+        "Reads a real open source repository and produces feature-development tasks for coding agents, each with a spec, a reference patch and tests proven in Docker.",
+      highlights: [
+        { value: "5", label: "validated tasks on pallets/click" },
+        { value: "0.96 to 1.00", label: "mutation scores of the reference patches" },
+        { value: "2,434", label: "existing tests kept green" },
+        { value: "0.0", label: "reward for a test-tampering agent" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/shipgate.svg", alt: "Terminal view of the seven pipeline stages and the five generated tasks with their mutation scores" },
+      gallery: [],
+      body: [
+        "I led team ShipGate in the Innodata AI Hackathon, coding task factory track. The pipeline pins a commit, maps the public API, has a model propose candidate features, and generates the instructions, a reference patch and feature tests for each.",
+        "Execution makes the final call. In Docker with no network, the patch must apply cleanly, the new tests must fail before it and pass after it, the full suite must stay green across three reruns, and mutation testing must kill at least 70% of mutants. Failures return to the model as a repair loop.",
+      ],
+      points: [
+        "Every task passes the linter, scores 0.0 with a do-nothing agent and 1.0 with the reference solution.",
+        "The verifier runs in a separate container and restores the original tests, so editing or deleting tests earns nothing. A tampering agent scored 0.0.",
+        "Claude and Gemini run through the same prompts and the same validator.",
+      ],
+      links: [{ label: "GitHub", url: "https://github.com/Lozsku/ShipGate" }],
+    },
+    {
+      id: "campaign-agent",
+      title: "Campaign budget agent",
+      tagline: "A Claude tool-calling agent that plans ad budgets, built in 24 hours",
+      year: "2026",
+      kind: "Hackathon",
+      private: true,
+      filters: ["ai"],
+      stack: ["Python", "Claude API", "Tool calling", "uv", "FFmpeg"],
+      summary:
+        "HackerRank Orchestrate, December 2026: an agent that acts as a media planner across 500 budget requests, with an evaluator that reviews every decision.",
+      highlights: [
+        { value: "500", label: "budget requests planned" },
+        { value: "12", label: "tools, including image and video-frame inspection" },
+        { value: "37/37", label: "sample allocations reproduced" },
+        { value: "270/270", label: "sample metrics reproduced" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/campaign-agent.svg", alt: "Cover: budget request, Claude agent loop with 12 tools, plan validator and evaluator" },
+      gallery: [
+        { src: "assets/img/campaign-agent/architecture.svg", alt: "Agent architecture diagram", caption: "Claude calls tools over the data as it stood on each request's cutoff date. A validator checks every plan before it is accepted." },
+        { src: "assets/img/campaign-agent/fundable-evidence.webp", alt: "Chart of which ad placements can be funded", caption: "Only 61% of 1,574 ad and placement pairs were fundable. The rest were pending, unavailable or over a limit." },
+      ],
+      body: [
+        "For each request the agent reads the client brief and the agency's records as of the cutoff date, decides which ads to fund, where to run them and how to split the budget, and recommends creative changes or A/B tests where the evidence supports them.",
+        "I started with the 37 worked samples. A cutoff-aware data layer plus one default rule reproduced every sample allocation and metric, which validated the data handling before any model call.",
+      ],
+      points: [
+        "The cutoff date is enforced in code, so the agent only sees data available at decision time.",
+        "A plan validator with a repair loop, deterministic metrics and citations, and a rule-based fallback.",
+        "An evaluator with per-case checks on evidence, reasoning and decision, plus an LLM judge with structured output.",
+      ],
+      links: [],
+    },
+    {
+      id: "saathi",
+      title: "Saathi",
+      tagline: "A voice-first agent that finds the welfare schemes a family can claim",
+      year: "2026",
+      kind: "Hackathon",
+      filters: ["ai"],
+      stack: ["Python", "Gemini", "Web Speech API", "Rules engine"],
+      summary:
+        "One spoken sentence about a household, in any of six languages, returns every government scheme it qualifies for, the reasons, the total value, and the steps to apply.",
+      highlights: [
+        { value: "6", label: "languages, answers read aloud" },
+        { value: "100%", label: "of eligibility decisions made by auditable rules" },
+        { value: "Offline", label: "deterministic fallback with no AI key" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/saathi.svg", alt: "Saathi: six languages and the flow from speech to profile, rules engine, schemes and application steps" },
+      gallery: [],
+      body: [
+        "India runs thousands of welfare schemes, and the people who need them most often cannot find them, read the forms, or receive the money because a bank account is unlinked. Saathi brings the schemes to the household.",
+        "Eligibility is computed in code. The language model turns speech into a structured profile and narrates the engine's verdict, so every scheme and every rupee figure on screen comes from an auditable rule. Each card lists exactly why the household qualifies.",
+      ],
+      points: [
+        "English, Hindi, Bengali, Tamil, Telugu and Marathi. A new language is a registry entry and a string table.",
+        "An application pack per scheme, with bank linking placed first when it is missing.",
+        "Runs on Gemini, OpenAI or a local model, and fully offline without one.",
+      ],
+      links: [{ label: "GitHub", url: "https://github.com/Lozsku/saathi-welfare-agent" }],
+    },
+    {
+      id: "vayu",
+      title: "Vayu",
+      tagline: "Plain-language air quality decisions, backed by a forecast",
+      year: "2026",
+      kind: "Hackathon",
+      filters: ["ai", "ml"],
+      stack: ["Python", "SQLite", "Time-series forecasting", "Anomaly detection", "Gemini"],
+      summary:
+        "Ask whether it is safe for a child to play outside in Delhi this evening and get a specific answer, grounded in the AQI, a 24-hour forecast and recent pollution spikes.",
+      highlights: [
+        { value: "24 h", label: "forecast with a confidence band" },
+        { value: "6", label: "cities, 12 stations" },
+        { value: "< 1 s", label: "from question to decision" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/vayu.svg", alt: "Cover: city AQI list, the Delhi decision card and a 7-day history with a 24-hour forecast" },
+      gallery: [
+        { src: "assets/img/vayu/dashboard.webp", alt: "Vayu dashboard", caption: "Cities ranked by air quality, a 7-day history with a 24-hour forecast, and detected pollution episodes." },
+        { src: "assets/img/vayu/ask.webp", alt: "Vayu answering a question", caption: "Each answer includes a 'Why this answer?' panel with the numbers behind it." },
+      ],
+      body: [
+        "Vayu turns air quality data into decisions. It computes the standard AQI from US EPA breakpoints, forecasts the next 24 hours from an hour-of-day profile and the recent trend, and flags pollution episodes with a rolling median and MAD z-score.",
+        "The language model narrates facts the engine computed, and the guidance adapts for children, older people, asthma, pregnancy and outdoor exercise.",
+      ],
+      points: [
+        "Dominant pollutant attribution for PM2.5, PM10, NO₂ and ozone.",
+        "A live cross-city alerts feed for local officials.",
+        "A deterministic composer keeps it working offline without an AI key.",
+      ],
+      links: [{ label: "GitHub", url: "https://github.com/Lozsku/vayu-air-intelligence" }],
+    },
+    {
+      id: "insiderpulse",
+      title: "InsiderPulse",
+      tagline: "SEC filing alerts, summarized by Claude in under a minute",
+      year: "2026",
+      kind: "Personal",
+      private: true,
+      filters: ["ai", "tools"],
+      stack: ["Next.js", "FastAPI", "PostgreSQL", "pgvector", "Claude API", "Stripe"],
+      summary:
+        "Polls SEC EDGAR every 10 seconds, summarizes each filing with Claude, scores its materiality, and pushes alerts to Telegram, Discord and email.",
+      highlights: [
+        { value: "10 s", label: "EDGAR polling interval" },
+        { value: "< 60 s", label: "from filing to alert" },
+        { value: "0 to 100", label: "materiality score per filing" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/insiderpulse.svg", alt: "Flow: SEC EDGAR to Claude summary to alerts, with cluster-buy detection" },
+      gallery: [],
+      body: [
+        "Material news often sits deep inside long filings. InsiderPulse reads 8-Ks, Form 4s and 13Fs as they land, writes a headline, materiality score, sentiment and tags for each, and delivers alerts to the channels traders already use.",
+      ],
+      points: [
+        "Cluster-buy detection flags two or more insiders buying within 14 days.",
+        "A public weekly leaderboard of insider buys and generated ticker pages.",
+        "Stripe checkout with signed webhooks, and a daily digest email.",
+      ],
+      links: [],
+    },
+    {
+      id: "cs-lab",
+      title: "CS Lab",
+      tagline: "A spaced-repetition study app where code answers really run",
+      year: "2026",
+      kind: "Personal",
+      private: true,
+      filters: ["tools"],
+      stack: ["Python", "JavaScript", "SQLite", "C++ toolchain"],
+      summary:
+        "Eleven computer science subjects in 1,940 cards. C++ answers are compiled and tested, Python runs, and SQL executes against SQLite, so any correct solution counts.",
+      highlights: [
+        { value: "1,940", label: "cards in 104 decks" },
+        { value: "171", label: "lessons with 656 diagrams" },
+        { value: "11", label: "subjects, from C++ to system design" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/cs-lab.svg", alt: "A CS Lab card about subnet sizes, answered correctly, with deck statistics" },
+      gallery: [],
+      body: [
+        "CS Lab covers C++, networks, operating systems, system design, machine learning, databases, concurrency, security, Linux and Git. Mistakes are explained in plain English, including memory bugs and data races, with the exact line.",
+      ],
+      points: [
+        "Missed cards return in the same session; known cards return after 1, 3, 7, 16 and 35 days.",
+        "Deck sessions, mixed review, weak spots, a 60-second speed round and timed mock interviews.",
+        "Runs offline and stores progress locally.",
+      ],
+      links: [],
+    },
+    {
+      id: "notes",
+      title: "Interview notes library",
+      tagline: "1,200 pages of first-principles engineering notes, typeset in LaTeX",
+      year: "2026",
+      kind: "Personal",
+      filters: ["tools"],
+      stack: ["LaTeX", "Markdown", "HTML flashcards"],
+      summary:
+        "A bookmarked PDF library for software engineering and ML interviews, with generated flashcards and a one-night cheat sheet.",
+      highlights: [
+        { value: "38", label: "editions" },
+        { value: "1,200+", label: "pages" },
+        { value: "240+", label: "flashcards" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/notes.svg", alt: "Cover: nine topic volumes on a shelf with the library's page, edition and flashcard counts" },
+      gallery: [
+        { src: "assets/img/notes-cover.webp", alt: "Pages from the notes library: the cover and two Operating Systems pages", caption: "Real pages from the library: the title page and two Operating Systems pages, each with diagrams, examples and interview questions." },
+      ],
+      body: [
+        "Every topic follows one structure: why it exists, core concepts, diagrams, real-world examples, interview questions, common mistakes and a cheat sheet.",
+      ],
+      points: [],
+      links: [{ label: "GitHub", url: "https://github.com/Lozsku/Notes" }],
+    },
+    {
+      id: "virtual-try-on",
+      title: "Virtual try-on with sharper fabric detail",
+      tagline: "B.Tech project with Prof. Brejesh Lall, IIT Delhi",
+      year: "2023",
+      kind: "Research",
+      private: true,
+      filters: ["ml"],
+      stack: ["PyTorch", "Computer vision", "AdaIN"],
+      summary:
+        "Improved garment texture in the GP-VTON virtual try-on model with Adaptive Instance Normalization and refined skin map estimation.",
+      highlights: [],
+      cover: { type: "image", src: "assets/img/covers/virtual-try-on.svg", alt: "Cover: garment feature fields before and after Adaptive Instance Normalization, with the AdaIN formula" },
+      gallery: [
+        { src: "assets/img/virtual-try-on/adain-garment.webp", alt: "Warped garment features before and after Adaptive Instance Normalization", caption: "Adaptive Instance Normalization carries texture from the previous flow block into the current one." },
+      ],
+      body: [
+        "GP-VTON warps a garment onto a person, and complex prints tend to blur along the way. I added Adaptive Instance Normalization between flow blocks to preserve texture and refined the skin map estimate, producing more photorealistic results on detailed fabrics.",
+      ],
+      points: [],
+      links: [{ label: "GP-VTON paper", url: "https://arxiv.org/abs/2303.13756" }],
+    },
+    {
+      id: "systems-coursework",
+      title: "Systems work at IIT Delhi",
+      tagline: "Kernels, GPUs, MPI, a Prolog interpreter and more",
+      year: "2022 to 2024",
+      kind: "Coursework",
+      filters: ["systems", "coursework"],
+      stack: ["C", "C++", "CUDA", "MPI", "OpenMP", "OCaml", "Python"],
+      summary:
+        "Copy-on-write fork and disk swapping in xv6, LeNet-5 in CUDA, distributed maze solving with MPI, and a Prolog interpreter in OCaml.",
+      highlights: [],
+      cover: { type: "image", src: "assets/img/covers/coursework.svg", alt: "Six systems projects: xv6, CUDA, MPI, OCaml, FP-tree and UDP" },
+      gallery: [],
+      body: [
+        "Each course has a written journal covering the problem, what I built and what it taught me. These are the strongest pieces.",
+      ],
+      points: [
+        "Operating systems: four xv6 kernel labs, then copy-on-write fork and page swapping to disk.",
+        "Parallel programming: LU decomposition with Pthreads and OpenMP, LeNet-5 with CUDA kernels and streams, and maze generation and solving with MPI.",
+        "Programming languages: lexer, parser, type checker, SECD machine and a complete Prolog interpreter in OCaml.",
+        "Data mining: an FP-tree miner that compresses transaction data, frequent subgraph mining, and graph neural networks.",
+        "Networks and security: reliable file transfer with congestion control over UDP, and cryptanalysis of weak AES.",
+      ],
+      links: [
+        { label: "Operating systems", url: "https://github.com/Lozsku/col331-operating-systems" },
+        { label: "Parallel programming", url: "https://github.com/Lozsku/col380-parallel-distributed" },
+        { label: "Programming languages", url: "https://github.com/Lozsku/col226-programming-languages" },
+        { label: "Data mining", url: "https://github.com/Lozsku/col761-data-mining" },
+        { label: "Networks", url: "https://github.com/Lozsku/col334-computer-networks" },
+        { label: "Security", url: "https://github.com/Lozsku/sil765-network-security" },
+      ],
+    },
+    {
+      id: "maze-game",
+      title: "Two-player campus maze game",
+      tagline: "A networked C++ game set on the IIT Delhi campus",
+      year: "2022",
+      kind: "Coursework",
+      filters: ["systems", "coursework"],
+      stack: ["C++", "SDL2", "Sockets", "Tiled"],
+      summary:
+        "A two-player race across a hand-built map of the IIT Delhi campus, played over sockets, with sound, hints, obstacles and levels.",
+      highlights: [],
+      cover: { type: "image", src: "assets/img/covers/maze-game.svg", alt: "Cover: a two-player maze with campus landmarks" },
+      gallery: [
+        { src: "assets/img/maze-game/campus-map.webp", alt: "Tile map of the IIT Delhi campus", caption: "The campus map, built in Tiled: hostels, sports grounds, shops and the lake." },
+      ],
+      body: [
+        "Built with a teammate for a software design course. Players race across campus managing health, coins and speed, collecting hints and avoiding obstacles through a series of levels.",
+      ],
+      points: [],
+      links: [{ label: "GitHub", url: "https://github.com/Lozsku/COP-GAME" }],
+    },
+    {
+      id: "curriculum-to-video",
+      title: "Curriculum to video, written in code",
+      tagline: "A pipeline that turns a course outline into a narrated, animated explainer",
+      year: "2026",
+      kind: "Personal",
+      private: true,
+      filters: ["ai", "tools"],
+      stack: ["Python", "Gemini TTS", "HyperFrames", "HTML and SVG", "FFmpeg", "Node.js"],
+      summary:
+        "A curriculum and narration script in Python becomes a narrated 1080p video: Gemini voices each part, every scene renders as an animated diagram, and HyperFrames outputs the MP4.",
+      highlights: [
+        { value: "42", label: "animated scenes in the Operating Systems course" },
+        { value: "~10 min", label: "1920×1080 video at 30 fps, with narration" },
+        { value: "8", label: "narration parts, sized to the free TTS tier" },
+        { value: "60", label: "icons themed inline, zero stock footage" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/curriculum-to-video.svg", alt: "Cover: the pipeline from scenes.py to MP4, a film strip of generated scenes and the narration waveform" },
+      intro: { type: "video", src: "assets/video/os-course-preview.mp4", poster: "assets/img/video-pipeline/title.webp", alt: "Preview of the generated Operating Systems course video", caption: "A 20-second preview of the generated course, six scenes at near real time." },
+      gallery: [
+        { src: "assets/img/video-pipeline/poster.webp", alt: "Video frame: paging diagram with logical pages mapped to physical frames", caption: "Paging, drawn as a diagram. Every scene in the course is visual first." },
+        { src: "assets/img/video-pipeline/scene-120.webp", alt: "Another frame from the generated course video", caption: "Each scene is an HTML and SVG composition with timed transitions." },
+      ],
+      body: [
+        "The video is code. A scenes file holds the curriculum and the narration for each scene. A script sends the narration to Gemini text-to-speech, and a builder combines scenes, audio and icons into one HTML composition that HyperFrames renders to MP4.",
+        "The worked example is a complete Operating Systems course covering booting, processes, scheduling, memory, paging and file systems in 42 scenes. The second version redrew every scene as a diagram or icon layout, which made the course far easier to follow.",
+        "The repository works as a template: copy the demo folder, write a new scenes file, and run the same four commands.",
+      ],
+      points: [
+        "Scenes are grouped into parts, and each part is one continuous TTS request. The voice stays consistent and usage stays inside the free tier's daily limit.",
+        "Measured audio length drives scene timing, so visuals stay in sync with narration.",
+        "Lint, validate and snapshot steps catch problems before the slow render.",
+      ],
+      links: [],
+    },
+  ],
+
+  filters: [
+    { id: "all", label: "All" },
+    { id: "ai", label: "Agents and LLMs" },
+    { id: "ml", label: "Machine learning" },
+    { id: "systems", label: "Systems" },
+    { id: "tools", label: "Tools" },
+    { id: "coursework", label: "Coursework" },
+  ],
+
+  experience: [
+    {
+      title: "Senior Software Engineer",
+      org: "Enterprise software",
+      when: "Jul 2024 to now",
+      where: "Bengaluru",
+      summary:
+        "I own monitoring and alerting for large enterprise customers, from requirements and design through production support.",
+      points: [
+        "Built forecasting models in Python that predict each business metric and set alert thresholds from the forecast, cutting false alarms for the on-call team.",
+        "Connected alerts to automated remediation with Ansible AWX playbooks and ServiceNow, so recurring incidents resolve on their own.",
+        "Built feature pipelines (lag features, rolling means, IQR outlier scores) that feed live alerting and root cause analysis.",
+        "Deployed services on Kubernetes with Helm across AWS and Azure, and serve as an escalation point for critical incidents.",
+      ],
+      learned:
+        "Production data is noisy and seasonal, so baselines must adapt to it. A clear root-cause write-up and a solid runbook are part of the fix.",
+      tools: ["Python", "SQL", "Kubernetes", "Helm", "AWS", "Azure", "Splunk", "AppDynamics", "Ansible AWX", "ServiceNow"],
+    },
+    {
+      title: "Research Intern",
+      org: "Samsung R&D Institute, Bangalore",
+      when: "May to Jul 2023",
+      where: "Bangalore",
+      summary: "Deep learning for binaural sound source localization.",
+      points: [
+        "Built a deep neural network in Python that learns the direct-path relative transfer function, holding its accuracy under strong noise and reverberation.",
+        "Beat MUSIC, TDOA, GCC-PHAT, an RNN and classical ITD/IID methods on localization error across noise and reverb levels.",
+      ],
+      learned: "",
+      tools: ["Python", "Deep learning", "Audio signal processing"],
+    },
+    {
+      title: "B.Tech, Computer Science and Engineering",
+      org: "Indian Institute of Technology Delhi",
+      logo: "assets/img/iitd-logo.svg",
+      when: "2020 to 2024",
+      where: "New Delhi",
+      summary:
+        "Operating systems, parallel programming, machine learning, computer vision, data mining, networks and security. B.Tech project on virtual try-on with Prof. Brejesh Lall.",
+      points: [],
+      learned: "",
+      tools: [],
+    },
+  ],
+
+  skills: [
+    { group: "Machine learning", items: ["PyTorch", "MLX", "Transformers", "LLM training and inference", "CUDA", "scikit-learn", "Computer vision", "Time series"] },
+    { group: "Agents and LLM apps", items: ["Claude API", "Gemini Live API", "Tool calling", "Vertex AI Search", "Google ADK", "Evaluation and LLM judges"] },
+    { group: "Languages", items: ["Python", "C++", "C", "SQL", "JavaScript", "OCaml", "Java", "Bash"] },
+    { group: "Backend and data", items: ["FastAPI", "Flask", "WebSockets", "Server-Sent Events", "PostgreSQL", "TimescaleDB", "DuckDB", "Redis", "SQLite", "Firestore"] },
+    { group: "Cloud and operations", items: ["Docker", "Kubernetes", "Helm", "Google Cloud Run", "AWS", "Azure", "GitHub Actions", "Grafana", "Prometheus", "Splunk", "AppDynamics"] },
+    { group: "Systems", items: ["xv6", "Pthreads", "OpenMP", "MPI", "Sockets", "Linux", "systemd"] },
+  ],
+
+  achievements: [
+    { value: "AIR 49", title: "JEE Main 2020", text: "All India Rank 49 among about 1.1 million candidates." },
+    { value: "KVPY", title: "KVPY Scholar", text: "Kishore Vaigyanik Protsahan Yojana fellowship, Department of Science and Technology, Government of India." },
+    { value: "#1", title: "NMTSC 2016", text: "First rank nationally in the National Mathematics Talent Search Competition." },
+    { value: "AIR 16", title: "AMTI 2016", text: "Junior final of the Association of Mathematics Teachers of India." },
+    { value: "5", title: "AI hackathon builds in 2026", text: "YantraMitra (Build with Google Gemini), Saathi and Vayu (Gen AI Academy APAC), ShipGate as team lead (Innodata AI Hackathon), and HackerRank Orchestrate." },
+  ],
+
+  contact: {
+    heading: "Get in touch",
+    text: "Open to senior engineering and ML roles, collaborations, and hard problems. Email gets the fastest reply.",
+  },
+};

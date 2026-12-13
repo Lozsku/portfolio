@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+  <radialGradient id="glow" cx="18%" cy="12%" r="75%"><stop offset="0" stop-color="#7aa2ff" stop-opacity=".22"/><stop offset="1" stop-color="#7aa2ff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#0e1118"/>
+<rect width="1600" height="900" fill="url(#dots)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<circle cx="300" cy="330" r="210" fill="#7aa2ff" fill-opacity="0.05"/>
+<circle cx="300" cy="330" r="165" fill="#7aa2ff" fill-opacity="0.09"/>
+<circle cx="300" cy="330" r="122" fill="#7aa2ff" fill-opacity="0.16"/>
+<circle cx="300" cy="330" r="84" fill="#7aa2ff"/>
+<rect x="282" y="282" width="36" height="62" rx="18" fill="#fff"/>
+<path d="M266 328 a34 34 0 0 0 68 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<line x1="300" y1="362" x2="300" y2="380" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<rect x="170" y="593" width="5" height="14" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="180" y="576" width="5" height="48" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="190" y="575" width="5" height="49" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="200" y="588" width="5" height="25" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="210" y="590" width="5" height="19" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="220" y="591" width="5" height="18" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="230" y="586" width="5" height="28" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="240" y="593" width="5" height="15" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="250" y="577" width="5" height="46" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="260" y="571" width="5" height="58" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="270" y="584" width="5" height="33" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="280" y="584" width="5" height="33" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="290" y="578" width="5" height="45" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="300" y="586" width="5" height="28" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="310" y="593" width="5" height="14" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="320" y="589" width="5" height="23" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="330" y="581" width="5" height="38" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="340" y="586" width="5" height="28" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="350" y="583" width="5" height="34" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="360" y="570" width="5" height="59" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="370" y="577" width="5" height="47" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="380" y="592" width="5" height="16" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="390" y="583" width="5" height="35" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="400" y="587" width="5" height="26" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="410" y="592" width="5" height="15" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<rect x="420" y="589" width="5" height="23" rx="2.5" fill="#7aa2ff" fill-opacity=".8"/>
+<text x="300" y="665" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="500" fill="#8e96a8" text-anchor="middle" >Listening · Telugu</text>
+<rect x="800" y="90" width="710" height="96" rx="22" fill="#7aa2ff"/>
+<text x="830" y="130" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#fff" text-anchor="start" >Kiln ID fan lo vibration ekkuva undi,</text>
+<text x="830" y="166" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#fff" text-anchor="start" >last time em chesaru?</text>
+<rect x="600" y="210" width="780" height="132" rx="22" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="630" y="254" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#e9ebf1" text-anchor="start" >Present vibration 6.58 mm/s, alarm limit paar ayindi.</text>
+<text x="630" y="292" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="400" fill="#8e96a8" text-anchor="start" >Last time impeller clean chesi trim balance chesaru.</text>
+<text x="630" y="326" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="500" fill="#f5c451" text-anchor="start" >Source: WO-48213 · impeller cleaned, trim balanced</text>
+<rect x="1160" y="366" width="350" height="64" rx="20" fill="#7aa2ff"/>
+<text x="1335" y="407" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#fff" text-anchor="middle" >Work order bana do.</text>
+<rect x="600" y="456" width="910" height="200" rx="22" fill="#151a24" stroke="#5fd3a5" stroke-width="3"/>
+<text x="632" y="506" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#5fd3a5" text-anchor="start" >WO-51878 · OPEN</text>
+<text x="632" y="556" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#e9ebf1" text-anchor="start" >Replace DE bearing, Kiln-2 ID fan</text>
+<text x="632" y="600" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="400" fill="#8e96a8" text-anchor="start" >Read back, confirmed by voice, verified against the maintenance API</text>
+<text x="1478" y="506" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="600" fill="#5fd3a5" text-anchor="end" >✓ verified</text>
+<rect x="90.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="116.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >26/27</text>
+<text x="116.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >voice tests passed in plant noise</text>
+<rect x="450.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="476.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >1.8 s</text>
+<text x="476.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >to first spoken word</text>
+<rect x="811.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="837.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >5</text>
+<text x="837.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >languages, code-mixed</text>
+<rect x="1171.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1197.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >3/3</text>
+<text x="1197.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >interruptions handled</text>
+</svg>

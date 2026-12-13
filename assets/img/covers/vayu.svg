@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+  <radialGradient id="glow" cx="18%" cy="12%" r="75%"><stop offset="0" stop-color="#ff7a59" stop-opacity=".22"/><stop offset="1" stop-color="#ff7a59" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#0e1118"/>
+<rect width="1600" height="900" fill="url(#dots)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<rect x="90" y="80" width="430" height="600" rx="26" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="130" y="140" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="500" fill="#8e96a8" text-anchor="start" >Cities · AQI</text>
+<text x="130" y="200" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="28" font-weight="500" fill="#e9ebf1" text-anchor="start" >Delhi</text>
+<rect x="410" y="168" width="74" height="44" rx="10" fill="#ff7a59"/>
+<text x="447" y="198" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#17130a" text-anchor="middle" >158</text>
+<text x="130" y="278" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="28" font-weight="500" fill="#e9ebf1" text-anchor="start" >Jakarta</text>
+<rect x="410" y="246" width="74" height="44" rx="10" fill="#ff9f43"/>
+<text x="447" y="276" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#17130a" text-anchor="middle" >127</text>
+<text x="130" y="356" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="28" font-weight="500" fill="#e9ebf1" text-anchor="start" >Mumbai</text>
+<rect x="410" y="324" width="74" height="44" rx="10" fill="#ff9f43"/>
+<text x="447" y="354" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#17130a" text-anchor="middle" >110</text>
+<text x="130" y="434" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="28" font-weight="500" fill="#e9ebf1" text-anchor="start" >Bangkok</text>
+<rect x="410" y="402" width="74" height="44" rx="10" fill="#f5c451"/>
+<text x="447" y="432" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#17130a" text-anchor="middle" >100</text>
+<text x="130" y="512" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="28" font-weight="500" fill="#e9ebf1" text-anchor="start" >Manila</text>
+<rect x="410" y="480" width="74" height="44" rx="10" fill="#f5c451"/>
+<text x="447" y="510" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#17130a" text-anchor="middle" >93</text>
+<text x="130" y="590" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="28" font-weight="500" fill="#e9ebf1" text-anchor="start" >Bengaluru</text>
+<rect x="410" y="558" width="74" height="44" rx="10" fill="#f5c451"/>
+<text x="447" y="588" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#17130a" text-anchor="middle" >91</text>
+<rect x="560" y="80" width="950" height="600" rx="26" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<circle cx="680" cy="210" r="78" fill="none" stroke="#262d3b" stroke-width="14"/>
+<circle cx="680" cy="210" r="78" fill="none" stroke="#ff7a59" stroke-width="14" stroke-dasharray="309 490" transform="rotate(-90 680 210)" stroke-linecap="round"/>
+<text x="680" y="222" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#ff7a59" text-anchor="middle" >158</text>
+<text x="680" y="254" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#8e96a8" text-anchor="middle" >Unhealthy</text>
+<text x="800" y="180" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#e9ebf1" text-anchor="start" >Delhi: limit outdoor activity</text>
+<text x="800" y="222" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="400" fill="#8e96a8" text-anchor="start" >Avoid outdoor exertion and keep windows closed.</text>
+<text x="800" y="256" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="400" fill="#8e96a8" text-anchor="start" >Forecast peak: AQI 218 around 08:30.</text>
+<polygon points="1222,383 1232,388 1242,395 1252,404 1262,414 1272,425 1282,437 1291,448 1301,459 1311,468 1321,476 1331,482 1341,485 1351,487 1361,485 1371,481 1381,475 1391,466 1400,455 1410,442 1420,429 1430,414 1440,400 1450,385 1460,372 1460,485 1450,495 1440,506 1430,518 1420,529 1410,539 1400,548 1391,556 1381,562 1371,565 1361,566 1351,564 1341,560 1331,553 1321,544 1311,533 1301,520 1291,506 1282,492 1272,477 1262,463 1252,450 1242,438 1232,427 1222,419" fill="#7aa2ff" fill-opacity=".16"/>
+<polyline points="610,473 619,455 628,449 637,455 645,467 654,478 663,483 672,479 681,467 690,451 699,437 708,433 716,442 725,464 734,495 743,529 752,558 761,575 770,578 779,569 787,553 796,536 805,526 814,524 823,531 832,543 841,552 849,554 858,543 867,520 876,490 885,457 894,431 903,417 912,418 920,432 929,453 938,475 947,491 956,498 965,495 974,487 983,479 991,478 1000,488 1009,509 1018,538 1027,567 1036,589 1045,598 1053,592 1062,573 1071,547 1080,520 1089,500 1098,490 1107,490 1116,497 1124,505 1133,507 1142,500 1151,482 1160,458 1169,434 1178,417 1187,412 1195,423 1204,447 1213,477 1222,507" fill="none" stroke="#38d9f5" stroke-width="3.5"/>
+<polyline points="1222,401 1232,408 1242,416 1252,427 1262,439 1272,451 1282,464 1291,477 1301,489 1311,500 1321,510 1331,517 1341,523 1351,525 1361,525 1371,523 1381,518 1391,511 1400,502 1410,491 1420,479 1430,466 1440,453 1450,440 1460,428" fill="none" stroke="#7aa2ff" stroke-width="3.5" stroke-dasharray="10 8"/>
+<line x1="1222" y1="320" x2="1222" y2="620" stroke="#8e96a8" stroke-dasharray="4 6"/>
+<text x="610" y="654" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="400" fill="#8e96a8" text-anchor="start" >7-day history</text>
+<text x="1460" y="654" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="600" fill="#7aa2ff" text-anchor="end" >24 h forecast</text>
+<rect x="90.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="116.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >6</text>
+<text x="116.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >cities, 12 stations</text>
+<rect x="450.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="476.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >24 h</text>
+<text x="476.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >forecast with confidence band</text>
+<rect x="811.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="837.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >MAD</text>
+<text x="837.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >z-score episode detection</text>
+<rect x="1171.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1197.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >&lt; 1 s</text>
+<text x="1197.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >question to decision</text>
+</svg>

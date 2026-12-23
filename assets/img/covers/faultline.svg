@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+  <radialGradient id="glow" cx="18%" cy="12%" r="75%"><stop offset="0" stop-color="#ff7a59" stop-opacity=".22"/><stop offset="1" stop-color="#ff7a59" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#0e1118"/>
+<rect width="1600" height="900" fill="url(#dots)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<rect x="90" y="80" width="760" height="600" rx="22" fill="#151a24" stroke="#262d3b" stroke-width="2"/><line x1="90" y1="140" x2="850" y2="140" stroke="#262d3b" stroke-width="2"/><circle cx="124" cy="110" r="7" fill="#ff5f57"/><circle cx="150" cy="110" r="7" fill="#febc2e"/><circle cx="176" cy="110" r="7" fill="#28c840"/><text x="470.0" y="119" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="middle" >live incident</text>
+<text x="130" y="215" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#ff7a59" text-anchor="start" >Buying is failing</text>
+<text x="130" y="262" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="400" fill="#8e96a8" text-anchor="start" >noticed 6 s after it broke</text>
+<text x="130" y="340" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#8e96a8" text-anchor="start" >Most likely cause</text>
+<text x="130" y="384" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="36" font-weight="600" fill="#e9ebf1" text-anchor="start" >A wrong setting in the database</text>
+<rect x="130" y="425" width="680" height="140" rx="16" fill="#0e1118" stroke="#262d3b" stroke-width="2"/>
+<text x="158" y="470" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="start" >evidence · orders ERROR</text>
+<text x="158" y="505" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="23" font-weight="500" fill="#f5c451" text-anchor="start" >cannot execute INSERT in a</text>
+<text x="158" y="537" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="23" font-weight="500" fill="#f5c451" text-anchor="start" >read-only transaction</text>
+<text x="130" y="630" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="22" font-weight="400" fill="#8e96a8" text-anchor="start" >Rules unsure, so the AI was asked. A person decides.</text>
+<rect x="890" y="80" width="620" height="600" rx="26" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="926" y="140" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="22" font-weight="500" fill="#8e96a8" text-anchor="start" >Right answers, 25 fresh incidents</text>
+<text x="926" y="222" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#e9ebf1" text-anchor="start" >Rules</text>
+<rect x="926" y="260" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="959" y="260" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="992" y="260" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="1025" y="260" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="1058" y="260" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="926" y="310" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="959" y="310" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="992" y="310" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="1025" y="310" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="1058" y="310" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="926" y="360" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="959" y="360" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="992" y="360" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="1025" y="360" width="27" height="42" rx="6" fill="#7aa2ff" fill-opacity=".9"/>
+<rect x="1058" y="360" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="926" y="410" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="959" y="410" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="992" y="410" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1025" y="410" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1058" y="410" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="926" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="959" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="992" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1025" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1058" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<text x="926" y="580" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="50" font-weight="700" fill="#7aa2ff" text-anchor="start" >56%</text>
+<text x="1116" y="222" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#e9ebf1" text-anchor="start" >AI</text>
+<rect x="1116" y="260" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1149" y="260" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1182" y="260" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1215" y="260" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1248" y="260" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1116" y="310" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1149" y="310" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1182" y="310" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1215" y="310" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1248" y="310" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1116" y="360" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1149" y="360" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1182" y="360" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1215" y="360" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1248" y="360" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1116" y="410" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1149" y="410" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1182" y="410" width="27" height="42" rx="6" fill="#c79bff" fill-opacity=".9"/>
+<rect x="1215" y="410" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1248" y="410" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1116" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1149" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1182" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1215" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1248" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<text x="1116" y="580" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="50" font-weight="700" fill="#c79bff" text-anchor="start" >72%</text>
+<text x="1306" y="222" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="28" font-weight="600" fill="#e9ebf1" text-anchor="start" >Rules first</text>
+<rect x="1306" y="260" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1339" y="260" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1372" y="260" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1405" y="260" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1438" y="260" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1306" y="310" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1339" y="310" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1372" y="310" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1405" y="310" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1438" y="310" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1306" y="360" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1339" y="360" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1372" y="360" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1405" y="360" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1438" y="360" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1306" y="410" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1339" y="410" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1372" y="410" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1405" y="410" width="27" height="42" rx="6" fill="#5fd3a5" fill-opacity=".9"/>
+<rect x="1438" y="410" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1306" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1339" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1372" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1405" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<rect x="1438" y="460" width="27" height="42" rx="6" fill="#262d3b" fill-opacity="1"/>
+<text x="1306" y="580" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="50" font-weight="700" fill="#5fd3a5" text-anchor="start" >76%</text>
+<text x="926" y="640" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="400" fill="#8e96a8" text-anchor="start" >rules first, AI only when unsure</text>
+<rect x="90.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="116.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >55</text>
+<text x="116.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >test incidents</text>
+<rect x="450.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="476.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >14</text>
+<text x="476.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >kinds of fault</text>
+<rect x="811.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="837.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >64%</text>
+<text x="837.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >fewer AI investigations</text>
+<rect x="1171.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1197.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >4 to 17 s</text>
+<text x="1197.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >to notice</text>
+</svg>

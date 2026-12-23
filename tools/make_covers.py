@@ -617,8 +617,35 @@ def vllm_pr():
     return frame("\n".join(b), GREEN)
 
 
+# ---------------------------------------------------------------- faultline
+def faultline():
+    b = [window(90, 80, 760, 600, "live incident")]
+    b.append(text(130, 215, "Buying is failing", 52, CORAL, 700))
+    b.append(text(130, 262, "noticed 6 s after it broke", 22, MUTED, 400, MONO))
+    b.append(text(130, 340, "Most likely cause", 24, MUTED, 500))
+    b.append(text(130, 384, "A wrong setting in the database", 36, TEXT, 600))
+    b.append(panel(130, 425, 680, 140, 16, BG))
+    b.append(text(158, 470, "evidence · orders ERROR", 20, MUTED, 500, MONO))
+    b.append(text(158, 505, "cannot execute INSERT in a", 23, AMBER, 500, MONO))
+    b.append(text(158, 537, "read-only transaction", 23, AMBER, 500, MONO))
+    b.append(text(130, 630, "Rules unsure, so the AI was asked. A person decides.", 22, MUTED, 400))
+    # one square per incident, right answers first
+    b.append(panel(890, 80, 620, 600, 26))
+    b.append(text(926, 140, "Right answers, 25 fresh incidents", 22, MUTED, 500, MONO))
+    for i, (name, n, col) in enumerate([("Rules", 14, BLUE), ("AI", 18, VIOLET), ("Rules first", 19, GREEN)]):
+        x = 926 + i * 190
+        b.append(text(x, 222, name, 28, TEXT, 600))
+        for k in range(25):
+            fill, op = (col, ".9") if k < n else (LINE, "1")
+            b.append(f'<rect x="{x + k % 5 * 33}" y="{260 + k // 5 * 50}" width="27" height="42" rx="6" fill="{fill}" fill-opacity="{op}"/>')
+        b.append(text(x, 580, f"{n * 4}%", 50, col, 700))
+    b.append(text(926, 640, "rules first, AI only when unsure", 20, MUTED, 400, MONO))
+    b.append(stat_row([("55", "test incidents"), ("14", "kinds of fault"), ("64%", "fewer AI investigations"), ("4 to 17 s", "to notice")]))
+    return frame("\n".join(b), CORAL)
+
+
 ALL = [("trading", trading), ("shipgate", shipgate), ("insiderpulse", insiderpulse), ("saathi", saathi), ("cs-lab", cslab),
-       ("coursework", coursework), ("local-llm", local_llm), ("llm-serve", llm_serve), ("vllm-pr", vllm_pr), ("yantramitra", yantramitra), ("vayu", vayu), ("campaign-agent", campaign),
+       ("coursework", coursework), ("local-llm", local_llm), ("llm-serve", llm_serve), ("faultline", faultline), ("vllm-pr", vllm_pr), ("yantramitra", yantramitra), ("vayu", vayu), ("campaign-agent", campaign),
        ("notes", notes), ("virtual-try-on", tryon), ("maze-game", maze), ("curriculum-to-video", video)]
 
 for name, fn in ALL:

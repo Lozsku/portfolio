@@ -24,7 +24,7 @@ Almost everything you read on the site lives in **`content.js`**. Edit it, save,
 Copy one of the objects in `projects` and change it. The fields:
 
 - `id`: a short name. The detail view opens at `#/project/<id>`, so you can share a direct link.
-- `featured: true`: shows it as a large row at the top. Keep this to about four.
+- `featured: true`: shows it as a large row at the top. Keep this to about five.
 - `filters`: which filter buttons show it: `ai`, `ml`, `systems`, `opensource`, `tools`, `coursework`.
 - `summary`: one or two sentences for the card. `body` (paragraphs) and `points` (bullets) are for the detail view.
 - `highlights`: big numbers. Featured rows show the first three; the detail view shows all of them.

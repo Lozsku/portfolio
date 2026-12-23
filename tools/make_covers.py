@@ -571,8 +571,54 @@ def video():
     return frame("\n".join(b), BLUE)
 
 
+# ---------------------------------------------------------------- llm serve
+def llm_serve():
+    random.seed(3)
+    b = [panel(90, 80, 760, 600, 26)]
+    b.append(text(130, 140, "Continuous batching · 8 seats", 22, MUTED, 500, MONO))
+    # each row is a seat, each block one answer (illustration)
+    cols = [AMBER, BLUE, GREEN, VIOLET, CORAL]
+    for r in range(8):
+        y, x, k = 185 + r * 54, 190, r
+        b.append(text(130, y + 26, str(r + 1), 20, MUTED, 500, MONO))
+        while x < 800:
+            w = min(random.randint(70, 230), 810 - x)
+            if w > 24:
+                b.append(f'<rect x="{x}" y="{y}" width="{w - 6}" height="38" rx="9" fill="{cols[k % 5]}" fill-opacity=".85"/>')
+            x, k = x + w, k + 1
+    b.append(text(190, 648, "a seat is filled the moment it is free", 20, MUTED, 400, MONO))
+    # tokens per second, 192 people at once, same memory
+    cx, cy, cw, ch = 890, 80, 620, 600
+    b.append(panel(cx, cy, cw, ch, 26))
+    b.append(text(cx + 36, cy + 60, "Tokens/s, 192 people at once", 22, MUTED, 500, MONO))
+    for i, (name, v, col) in enumerate([("llm-serve", 302, AMBER), ("vLLM, same memory", 628, BLUE)]):
+        y = cy + 150 + i * 170
+        b.append(text(cx + 36, y, name, 28, TEXT, 600))
+        b.append(f'<rect x="{cx + 36}" y="{y + 24}" width="{v / 628 * 430:.0f}" height="66" rx="12" fill="{col}"/>')
+        b.append(text(cx + 36 + v / 628 * 430 + 18, y + 71, str(v), 38, col, 700))
+    b.append(text(cx + 36, cy + ch - 80, "Tesla T4 · Qwen3-0.6B", 20, MUTED, 400, MONO))
+    b.append(text(cx + 36, cy + ch - 46, "same memory for conversations", 20, MUTED, 400, MONO))
+    b.append(stat_row([("48%", "of vLLM's speed when full"), ("~650", "lines of Python"), ("1.8×", "from continuous batching"), ("≤ 32 s", "to recover from failures")]))
+    return frame("\n".join(b), AMBER)
+
+
+# ---------------------------------------------------------------- vllm pull request
+def vllm_pr():
+    line = "WARNING Attempted to load weight model.layers.{}.{} with dtype bfloat16 into float16"
+    names = ["self_attn.q_proj.weight", "self_attn.k_proj.weight", "mlp.up_proj.weight", "mlp.down_proj.weight", "input_layernorm.weight"]
+    b = [window(90, 70, 1420, 340, "before: 171 warnings")]
+    for i in range(7):
+        b.append(text(130, 175 + i * 32, line.format(i // 5, names[i % 5]), 21, CORAL, 400, MONO, extra=f'fill-opacity="{1 - i * .12:.2f}"'))
+    b.append(window(90, 440, 1420, 250, "after: 2 warnings"))
+    b.append(text(130, 550, "WARNING Attempted to load 170 weight(s) with dtype bfloat16 into float16 in Qwen3Model", 23, GREEN, 500, MONO))
+    b.append(text(130, 596, "WARNING Attempted to load 1 weight(s) with dtype bfloat16 into float16 in Qwen3ForCausalLM", 23, GREEN, 500, MONO))
+    b.append(text(130, 650, "the full list stays available in debug mode", 20, MUTED, 400, MONO))
+    b.append(stat_row([("171 → 2", "warnings at startup"), ("1 file", "+32 / -10 lines"), ("24 of 24", "test answers identical"), ("Open", "pull request, in review")]))
+    return frame("\n".join(b), GREEN)
+
+
 ALL = [("trading", trading), ("shipgate", shipgate), ("insiderpulse", insiderpulse), ("saathi", saathi), ("cs-lab", cslab),
-       ("coursework", coursework), ("local-llm", local_llm), ("yantramitra", yantramitra), ("vayu", vayu), ("campaign-agent", campaign),
+       ("coursework", coursework), ("local-llm", local_llm), ("llm-serve", llm_serve), ("vllm-pr", vllm_pr), ("yantramitra", yantramitra), ("vayu", vayu), ("campaign-agent", campaign),
        ("notes", notes), ("virtual-try-on", tryon), ("maze-game", maze), ("curriculum-to-video", video)]
 
 for name, fn in ALL:

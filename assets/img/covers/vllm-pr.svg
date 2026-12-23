@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<defs>
+  <radialGradient id="glow" cx="18%" cy="12%" r="75%"><stop offset="0" stop-color="#5fd3a5" stop-opacity=".22"/><stop offset="1" stop-color="#5fd3a5" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#ffffff" fill-opacity=".06"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#0e1118"/>
+<rect width="1600" height="900" fill="url(#dots)"/>
+<rect width="1600" height="900" fill="url(#glow)"/>
+<rect x="90" y="70" width="1420" height="340" rx="22" fill="#151a24" stroke="#262d3b" stroke-width="2"/><line x1="90" y1="130" x2="1510" y2="130" stroke="#262d3b" stroke-width="2"/><circle cx="124" cy="100" r="7" fill="#ff5f57"/><circle cx="150" cy="100" r="7" fill="#febc2e"/><circle cx="176" cy="100" r="7" fill="#28c840"/><text x="800.0" y="109" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="middle" >before: 171 warnings</text>
+<text x="130" y="175" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="21" font-weight="400" fill="#ff7a59" text-anchor="start" fill-opacity="1.00">WARNING Attempted to load weight model.layers.0.self_attn.q_proj.weight with dtype bfloat16 into float16</text>
+<text x="130" y="207" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="21" font-weight="400" fill="#ff7a59" text-anchor="start" fill-opacity="0.88">WARNING Attempted to load weight model.layers.0.self_attn.k_proj.weight with dtype bfloat16 into float16</text>
+<text x="130" y="239" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="21" font-weight="400" fill="#ff7a59" text-anchor="start" fill-opacity="0.76">WARNING Attempted to load weight model.layers.0.mlp.up_proj.weight with dtype bfloat16 into float16</text>
+<text x="130" y="271" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="21" font-weight="400" fill="#ff7a59" text-anchor="start" fill-opacity="0.64">WARNING Attempted to load weight model.layers.0.mlp.down_proj.weight with dtype bfloat16 into float16</text>
+<text x="130" y="303" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="21" font-weight="400" fill="#ff7a59" text-anchor="start" fill-opacity="0.52">WARNING Attempted to load weight model.layers.0.input_layernorm.weight with dtype bfloat16 into float16</text>
+<text x="130" y="335" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="21" font-weight="400" fill="#ff7a59" text-anchor="start" fill-opacity="0.40">WARNING Attempted to load weight model.layers.1.self_attn.q_proj.weight with dtype bfloat16 into float16</text>
+<text x="130" y="367" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="21" font-weight="400" fill="#ff7a59" text-anchor="start" fill-opacity="0.28">WARNING Attempted to load weight model.layers.1.self_attn.k_proj.weight with dtype bfloat16 into float16</text>
+<rect x="90" y="440" width="1420" height="250" rx="22" fill="#151a24" stroke="#262d3b" stroke-width="2"/><line x1="90" y1="500" x2="1510" y2="500" stroke="#262d3b" stroke-width="2"/><circle cx="124" cy="470" r="7" fill="#ff5f57"/><circle cx="150" cy="470" r="7" fill="#febc2e"/><circle cx="176" cy="470" r="7" fill="#28c840"/><text x="800.0" y="479" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="500" fill="#8e96a8" text-anchor="middle" >after: 2 warnings</text>
+<text x="130" y="550" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="23" font-weight="500" fill="#5fd3a5" text-anchor="start" >WARNING Attempted to load 170 weight(s) with dtype bfloat16 into float16 in Qwen3Model</text>
+<text x="130" y="596" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="23" font-weight="500" fill="#5fd3a5" text-anchor="start" >WARNING Attempted to load 1 weight(s) with dtype bfloat16 into float16 in Qwen3ForCausalLM</text>
+<text x="130" y="650" font-family="'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="400" fill="#8e96a8" text-anchor="start" >the full list stays available in debug mode</text>
+<rect x="90.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="116.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >171 → 2</text>
+<text x="116.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >warnings at startup</text>
+<rect x="450.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="476.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >1 file</text>
+<text x="476.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >+32 / -10 lines</text>
+<rect x="811.0" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="837.0" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >24 of 24</text>
+<text x="837.0" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >test answers identical</text>
+<rect x="1171.5" y="730" width="338.5" height="110" rx="18" fill="#151a24" stroke="#262d3b" stroke-width="2"/>
+<text x="1197.5" y="782" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#e9ebf1" text-anchor="start" >Open</text>
+<text x="1197.5" y="818" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#8e96a8" text-anchor="start" >pull request, in review</text>
+</svg>

@@ -49,7 +49,7 @@ window.SITE = {
       id          short name used in the link (#/project/<id>)
       title, tagline, year, kind ("Personal", "Hackathon", "Coursework", "Research")
       featured    true = shown large at the top (in the order they appear here)
-      filters     which filter buttons show it: "ai", "ml", "systems", "tools", "coursework"
+      filters     which filter buttons show it: "ai", "ml", "systems", "opensource", "tools", "coursework"
       stack       list of technologies
       summary     1 to 2 sentences for the card
       highlights  big numbers for the detail view
@@ -105,6 +105,51 @@ window.SITE = {
       links: [
         { label: "GitHub", url: "https://github.com/Lozsku/local-llm" },
         { label: "Blog post", url: "https://github.com/Lozsku/local-llm/blob/main/docs/blog.md" },
+      ],
+    },
+    {
+      id: "llm-serve",
+      title: "An LLM inference server from scratch",
+      tagline: "Half of vLLM's speed under load, in about 650 lines of Python",
+      year: "2026",
+      kind: "Personal",
+      featured: true,
+      filters: ["ai", "ml", "systems"],
+      stack: ["Python", "PyTorch", "FastAPI", "Kubernetes", "Prometheus", "Grafana", "Docker", "Helm", "Server-Sent Events"],
+      summary:
+        "A small vLLM built one idea at a time: streaming, continuous batching, a memory budget and a prefix cache behind an OpenAI-style API. Then raced against vLLM on the same GPU, with every prediction written before the run.",
+      highlights: [
+        { value: "48%", label: "of vLLM's speed with 192 requests at once and the same memory" },
+        { value: "1.8×", label: "tokens per second from continuous batching alone" },
+        { value: "0.24 → 0.06 s", label: "median time to first words with a prefix cache" },
+        { value: "32 s", label: "slowest recovery after a crash, a freeze or a flood" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/llm-serve.svg", alt: "Cover: eight seats filled by continuous batching, and tokens per second for llm-serve (302) against vLLM (628)" },
+      intro: { type: "video", src: "assets/video/llm-serve-race.mp4", poster: "assets/img/llm-serve/race-poster.webp", alt: "Animation of 192 requests being answered by llm-serve and by vLLM side by side", caption: "192 requests at the same moment, llm-serve against vLLM on a Tesla T4. Drawn from the real results at 3x speed." },
+      gallery: [
+        { src: "assets/img/llm-serve/speed.webp", alt: "Chart: tokens per second for llm-serve and three vLLM settings in three tests", caption: "Tokens per second on the same GPU. With nothing compiled, vLLM is slower than llm-serve for a single request." },
+        { src: "assets/img/llm-serve/why.webp", alt: "Chart splitting the gap to vLLM into requests at once and time per token", caption: "The 2.1x gap splits into two equal halves: vLLM fits 1.44x more requests, and each token takes 1.44x less time." },
+        { src: "assets/img/llm-serve/batching.webp", alt: "Timeline of 64 requests with static and continuous batching", caption: "The same 64 requests with static and continuous batching. One scheduling rule changes, and throughput goes from 106 to 191 tokens per second." },
+        { src: "assets/img/llm-serve/flood.webp", alt: "Chart of waiting time during a flood, with and without a limit on the line", caption: "Too many requests at once. A limit on the line more than doubles the people served within two seconds." },
+        { src: "assets/img/llm-serve/prefix.webp", alt: "Chart of the prefix cache and chunked prompt reading, each on its own", caption: "Prefix cache and chunked prompt reading, measured separately and then together." },
+        { src: "assets/img/llm-serve/dashboard.webp", alt: "Grafana dashboard during four planned failures", caption: "The Grafana dashboard while the service is killed, frozen, flooded and given a broken version." },
+      ],
+      body: [
+        "I wanted to know which ideas make tools like vLLM fast, and what each one is worth. So I wrote Qwen3-0.6B in plain PyTorch, started with a server that handles one request at a time, and added one idea per checkpoint.",
+        "Each checkpoint follows the same loop: ask a question, build it, check that the answers are still correct, commit a prediction, run the test, and write down what happened. On the CPU in full precision, batched answers match the answers each request gets alone.",
+        "The last test ran llm-serve and vLLM on the same Kaggle Tesla T4. With the same memory for conversations and 192 requests at once, llm-serve reaches 302 tokens per second against 628. My predictions for vLLM under load were three to five times too high, and the journal says so.",
+      ],
+      points: [
+        "Continuous batching: 106 to 191 tokens per second at 4 requests per second, and the median answer drops from 12.6 to 4.5 seconds.",
+        "Load shedding: in a flood of 192 requests, 84 get their first words within two seconds instead of 36, for almost the same throughput.",
+        "Prefix cache: 96% of prompt tokens copied instead of read again when chatbots share their instructions.",
+        "Chunked prompt reading backfired at 128 tokens. A control workload exposed it, and 512 became the default.",
+        "Runs in Kubernetes with Prometheus and Grafana. A health check that asks whether work is moving catches a frozen model that still answers the network.",
+      ],
+      links: [
+        { label: "GitHub", url: "https://github.com/Lozsku/llm-serve" },
+        { label: "Paper", url: "https://github.com/Lozsku/llm-serve/blob/main/paper/main.pdf" },
+        { label: "Blog post", url: "https://github.com/Lozsku/llm-serve/blob/main/docs/blog.md" },
       ],
     },
     {
@@ -187,6 +232,35 @@ window.SITE = {
         { label: "Live demo", url: "https://yantramitra-8567287533.asia-south1.run.app" },
         { label: "GitHub", url: "https://github.com/Lozsku/yantramitra" },
       ],
+    },
+    {
+      id: "vllm-pr",
+      title: "Pull request to vLLM",
+      tagline: "171 repeated startup warnings become 2, with the full list kept for debugging",
+      year: "2026",
+      kind: "Open source",
+      filters: ["ai", "systems", "opensource"],
+      stack: ["Python", "PyTorch", "vLLM", "pytest"],
+      summary:
+        "While racing my own server against vLLM, I saw it print the same warning 171 times at startup. I traced it to the weight loader and opened a pull request that groups the warnings. It is open and waiting for review.",
+      highlights: [
+        { value: "171 → 2", label: "warnings when Qwen3-0.6B starts on a Tesla T4" },
+        { value: "323 → 153", label: "startup log lines with half precision" },
+        { value: "24 of 24", label: "test answers identical before and after" },
+        { value: "+32 / -10", label: "lines, in one file" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/vllm-pr.svg", alt: "Cover: a wall of 171 startup warnings before the change and two summary lines after it" },
+      gallery: [],
+      body: [
+        "vLLM warns when a weight in the checkpoint has a different number format from the model. When the whole model is converted, that means one warning per weight, and a mismatch that matters is easy to miss.",
+        "The change writes one warning for each pair of formats, with a count and an example, and moves the per-weight lines to debug mode. The summary also appears when loading fails, because that is when the clue helps most.",
+      ],
+      points: [
+        "Tested with vllm serve on a Tesla T4 in three configurations, on the same official build with and without the change.",
+        "Loaded weights are bit-identical before and after, checked on the CPU for two conversions.",
+        "Checked against existing issues and pull requests, and follows up on two merged ones. AI assistance is disclosed in the pull request, as vLLM asks.",
+      ],
+      links: [{ label: "Pull request", url: "https://github.com/vllm-project/vllm/pull/77265" }],
     },
     {
       id: "shipgate",
@@ -507,6 +581,7 @@ window.SITE = {
     { id: "ai", label: "Agents and LLMs" },
     { id: "ml", label: "Machine learning" },
     { id: "systems", label: "Systems" },
+    { id: "opensource", label: "Open source" },
     { id: "tools", label: "Tools" },
     { id: "coursework", label: "Coursework" },
   ],
@@ -557,7 +632,7 @@ window.SITE = {
   ],
 
   skills: [
-    { group: "Machine learning", items: ["PyTorch", "MLX", "Transformers", "LLM training and inference", "CUDA", "scikit-learn", "Computer vision", "Time series"] },
+    { group: "Machine learning", items: ["PyTorch", "MLX", "Transformers", "LLM training and inference", "LLM serving", "vLLM", "CUDA", "scikit-learn", "Computer vision", "Time series"] },
     { group: "Agents and LLM apps", items: ["Claude API", "Gemini Live API", "Tool calling", "Vertex AI Search", "Google ADK", "Evaluation and LLM judges"] },
     { group: "Languages", items: ["Python", "C++", "C", "SQL", "JavaScript", "OCaml", "Java", "Bash"] },
     { group: "Backend and data", items: ["FastAPI", "Flask", "WebSockets", "Server-Sent Events", "PostgreSQL", "TimescaleDB", "DuckDB", "Redis", "SQLite", "Firestore"] },

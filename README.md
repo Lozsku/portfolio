@@ -24,8 +24,8 @@ Almost everything you read on the site lives in **`content.js`**. Edit it, save,
 Copy one of the objects in `projects` and change it. The fields:
 
 - `id`: a short name. The detail view opens at `#/project/<id>`, so you can share a direct link.
-- `featured: true`: shows it as a large row at the top. Keep this to about three.
-- `filters`: which filter buttons show it: `ai`, `ml`, `systems`, `tools`, `coursework`.
+- `featured: true`: shows it as a large row at the top. Keep this to about four.
+- `filters`: which filter buttons show it: `ai`, `ml`, `systems`, `opensource`, `tools`, `coursework`.
 - `summary`: one or two sentences for the card. `body` (paragraphs) and `points` (bullets) are for the detail view.
 - `highlights`: big numbers. Featured rows show the first three; the detail view shows all of them.
 - `cover`: what shows on the card.
@@ -111,7 +111,7 @@ What this site takes from them, in its own way:
   by confidence in the same amber and coral as the Tiny Storyteller demo from the local-llm project.
 - A quiet **dot field** in the background ripples slowly and gathers around the cursor, plus a soft
   **cursor spotlight** and **grain**.
-- **Projects come first.** The three featured projects are large rows with tilt-on-hover media; the rest are
+- **Projects come first.** The featured projects are large rows with tilt-on-hover media; the rest are
   filterable cards with a glowing border that follows the cursor.
 - A **detail view** for every project: image gallery, numbers, write-up and links, with its own URL.
 - **Fast and accessible**: no framework, WebP images, videos that only play while visible, a background that

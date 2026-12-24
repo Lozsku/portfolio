@@ -644,8 +644,34 @@ def faultline():
     return frame("\n".join(b), CORAL)
 
 
+# ---------------------------------------------------------------- raft-kv
+def raft_kv():
+    b = [panel(90, 80, 760, 600, 26)]
+    b.append(text(130, 140, "The network splits in two", 22, MUTED, 500, MONO))
+    # five servers and their logs, the split between the third and the fourth (illustration)
+    for i, (name, role, n) in enumerate([("s1", "follows", 11), ("s3", "follows", 11), ("s4", "leader", 11), ("s2", "old leader", 7), ("s5", "follows", 7)]):
+        y, col = 175 + i * 92 + (26 if i > 2 else 0), {"leader": GREEN, "old leader": AMBER}.get(role, LINE)
+        b.append(panel(130, y, 680, 74, 14, BG, col))
+        b.append(text(152, y + 34, name, 24, TEXT, 600, MONO))
+        b.append(text(152, y + 58, role, 16, MUTED, 400, MONO))
+        for k in range(n):
+            new = i > 2 and k == n - 1
+            b.append(f'<rect x="{290 + k * 45}" y="{y + 17}" width="38" height="40" rx="8" fill="{CORAL if new else GREEN}" fill-opacity="{1 if new else .85}"/>')
+    b.append(f'<line x1="130" y1="459" x2="810" y2="459" stroke="{CORAL}" stroke-width="4" stroke-dasharray="16 12"/>')
+    # one square per planted bug
+    b.append(panel(890, 80, 620, 600, 26))
+    b.append(text(926, 140, "238 bugs planted in its own code", 22, MUTED, 500, MONO))
+    for k in range(238):
+        fill, op = (GREEN, ".85") if k < 192 else (LINE, "1")
+        b.append(f'<rect x="{926 + k % 20 * 27.5:.1f}" y="{172 + k // 20 * 30}" width="22" height="24" rx="5" fill="{fill}" fill-opacity="{op}"/>')
+    b.append(text(926, 592, "192 caught", 40, GREEN, 700))
+    b.append(text(926, 640, "the other 46 seem to do no harm", 20, MUTED, 400, MONO))
+    b.append(stat_row([("40,000×", "faster than real time"), ("0 of 10,000", "pretend worlds wrong"), ("1,994 vs 2,224", "writes/s against etcd"), ("1.35 s", "to replace a dead leader")]))
+    return frame("\n".join(b), GREEN)
+
+
 ALL = [("trading", trading), ("shipgate", shipgate), ("insiderpulse", insiderpulse), ("saathi", saathi), ("cs-lab", cslab),
-       ("coursework", coursework), ("local-llm", local_llm), ("llm-serve", llm_serve), ("faultline", faultline), ("vllm-pr", vllm_pr), ("yantramitra", yantramitra), ("vayu", vayu), ("campaign-agent", campaign),
+       ("coursework", coursework), ("local-llm", local_llm), ("llm-serve", llm_serve), ("raft-kv", raft_kv), ("faultline", faultline), ("vllm-pr", vllm_pr), ("yantramitra", yantramitra), ("vayu", vayu), ("campaign-agent", campaign),
        ("notes", notes), ("virtual-try-on", tryon), ("maze-game", maze), ("curriculum-to-video", video)]
 
 for name, fn in ALL:

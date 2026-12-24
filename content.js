@@ -153,6 +153,51 @@ window.SITE = {
       ],
     },
     {
+      id: "raft-kv",
+      title: "A replicated database, built inside a simulator",
+      tagline: "Raft in Go, tested by thousands of repeatable disasters, then raced against etcd",
+      year: "2026",
+      kind: "Personal",
+      featured: true,
+      filters: ["systems"],
+      stack: ["Go", "Raft", "Deterministic simulation", "Linearizability", "TCP", "etcd", "LaTeX"],
+      summary:
+        "A key-value store on several servers that keeps its data when some of them crash. Its whole world, including clock, network, disk and crashes, comes from one number, so every failure can be replayed exactly. Then I planted 238 bugs to test the tests.",
+      highlights: [
+        { value: "192 of 238", label: "planted bugs caught; the other 46 seem to do no harm" },
+        { value: "40,000×", label: "faster than real time, and every failure repeatable from its seed" },
+        { value: "1,994 vs 2,224", label: "durable writes per second against etcd, limited by one shared drive" },
+        { value: "1.35 s", label: "without service after the leader is killed, the same as etcd" },
+      ],
+      cover: { type: "image", src: "assets/img/covers/raft-kv.svg", alt: "Cover: five servers and their logs while the network is split, and 238 planted bugs of which 192 were caught" },
+      intro: { type: "video", src: "assets/video/raft-kv-tour.mp4", poster: "assets/img/raft-kv/tour-poster.webp", alt: "Tour of raft-kv: a network split, a thousand simulated power cuts, a planted bug, old reads and the race against etcd", caption: "The project in 100 seconds. The clips are drawn from real runs of the simulator and the servers." },
+      gallery: [
+        { src: "assets/img/raft-kv/bugs.webp", alt: "Chart of planted bugs caught by three versions of the simulator", caption: "How good is the simulator? 150 of 238 planted bugs with identical worlds, 175 with varied ones, 192 with aimed disasters, speed limits and two new tests." },
+        { src: "assets/img/raft-kv/race.webp", alt: "Charts of writes, reads and downtime for raft-kv and etcd", caption: "Three servers each on one laptop. Durable writes are a tie because both fill the same drive." },
+        { src: "assets/img/raft-kv/reads.webp", alt: "Charts of read cost and stale reads for three ways to serve a read", caption: "Three ways to read. The lease is the fastest, and the only one that can give old answers when clocks are badly wrong." },
+        { src: "assets/img/raft-kv/saves.webp", alt: "Charts of restart time with snapshots and commands per second with shared saves", caption: "Snapshots keep a restart at 5 ms. Sharing each trip to the disk gives 14 times as many commands with 64 clients." },
+        { src: "assets/img/raft-kv/timeouts.webp", alt: "Chart of time without a leader for different timeouts", caption: "Time without a leader after a crash, in the simulator. Almost all of it is waiting to be sure." },
+        { src: "assets/img/raft-kv/demo.webp", alt: "Terminal output of the demo: leaders are killed and no confirmed write is lost", caption: "The 15-second demo: five kills, and every confirmed number is read back." },
+      ],
+      body: [
+        "Replicated databases fail in rare moments, such as a power cut between a vote and the next message. So I built the simulator first and the database inside it. The Raft code never touches a clock, a socket or a file, which is why the same code runs in the simulator and in real servers.",
+        "A simulator that finds nothing may just be blind. I planted 238 one-line bugs in my own code and counted. With identical settings it caught 63%, with varied worlds 74%, and the bugs that escaped showed what was missing. The final 81% leaves 46 that, from reading the code, change nothing that matters.",
+        "Then three real servers raced etcd on one laptop. Writes were a tie, but counting the saves showed why: both had filled the same drive. After a kill my servers were sometimes slower than they should have been, because a request for a vote vanished in a dead connection. The simulator could not have found that, since its network has messages but no connections.",
+      ],
+      points: [
+        "Raft from the paper: elections, replication, snapshots, shared saves, and sessions so that a repeated request is carried out once.",
+        "Its own linearizability checker, which agreed with Porcupine on 100,000 random histories.",
+        "Before the first planted bug, varied worlds found a real one: two servers that argued forever.",
+        "Real servers are killed, frozen and cut off from each other while every answer is checked, up to 117,428 requests in one run.",
+        "Without waiting for the drive it writes about twice as fast as etcd, because it does much less. It is not a replacement for etcd.",
+      ],
+      links: [
+        { label: "GitHub", url: "https://github.com/Lozsku/raft-kv" },
+        { label: "Paper", url: "https://github.com/Lozsku/raft-kv/blob/main/paper/main.pdf" },
+        { label: "Blog post", url: "https://github.com/Lozsku/raft-kv/blob/main/docs/blog.md" },
+      ],
+    },
+    {
       id: "faultline",
       title: "An incident investigator that is graded",
       tagline: "Breaks a small shop on purpose, finds the cause, and counts how often it is right",
@@ -678,10 +723,10 @@ window.SITE = {
   skills: [
     { group: "Machine learning", items: ["PyTorch", "MLX", "Transformers", "LLM training and inference", "LLM serving", "vLLM", "CUDA", "scikit-learn", "Computer vision", "Time series"] },
     { group: "Agents and LLM apps", items: ["Claude API", "Gemini Live API", "Tool calling", "Vertex AI Search", "Google ADK", "Evaluation and LLM judges"] },
-    { group: "Languages", items: ["Python", "C++", "C", "SQL", "JavaScript", "OCaml", "Java", "Bash"] },
+    { group: "Languages", items: ["Python", "Go", "C++", "C", "SQL", "JavaScript", "OCaml", "Java", "Bash"] },
     { group: "Backend and data", items: ["FastAPI", "Flask", "WebSockets", "Server-Sent Events", "PostgreSQL", "TimescaleDB", "DuckDB", "Redis", "SQLite", "Firestore"] },
     { group: "Cloud and operations", items: ["Docker", "Kubernetes", "Helm", "Google Cloud Run", "AWS", "Azure", "GitHub Actions", "Grafana", "Prometheus", "OpenTelemetry", "Splunk", "AppDynamics"] },
-    { group: "Systems", items: ["xv6", "Pthreads", "OpenMP", "MPI", "Sockets", "Linux", "systemd"] },
+    { group: "Systems", items: ["Raft", "Deterministic simulation testing", "xv6", "Pthreads", "OpenMP", "MPI", "Sockets", "Linux", "systemd"] },
   ],
 
   achievements: [
